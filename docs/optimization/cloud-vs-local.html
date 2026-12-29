@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>클라우드 vs 로컬 · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link active">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>스마트홈 최적화 기법</span>
+        <span>/</span>
+        <strong>클라우드 vs 로컬</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">스마트홈 최적화 기법</span>
+          <h1>클라우드 vs 로컬</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2025.03.28. 에 업데이트 됨)
+</p>
+
+<h3 color="gray">
+스마트홈의 자동화를 만들다 보면, 어떤 것은 매우 빠르고, 어떤 것은 느리거나 잘 안될 때가 있다. 이러한 다름이 나오게 된 기술적인 바탕은 <b>클라우드와 로컬로 나누어지는 서로 다른 네트워크 시스템이</b>다.
+</h3>
+
+<h3 color="gray">
+SmartThings는 클라우드와 로컬이라는 두 가지의 네트워크 시스템을 가지고 있다.
+</h3>
+
+<h3 color="gray">
+두 네트워크 시스템의 다름을 알게 되면, 자동화가 내가 바라는대로 돌아가는<b> 것을 넘어서, </b>스마트홈을 <b>최적화 할 수 있다.</b>
+</h3>
+
+
+
+
+
+
+
+<h2>무엇이 클라우드 네트워크일까?</h2>
+
+<h3 color="gray">
+클라우드 네트워크는 SmartThings Cloud로 돌아가는 네트워크이다. 
+</h3>
+
+<h3 color="gray">
+클라우드 네트워크에서는 자동화나 IoT 디바이스의 컨트롤을 <b>SmartThings Cloud에서 돌린</b>다. 유저가 IoT 디바이스를 컨트롤하거나, SmartThings에서 만든 자동화가 SmartThings Cloud에 저장되고 돌아간다.
+</h3>
+
+<h3 color="gray">
+예를 들어, 유저가 SmartThings로 Bespoke 정수기에게 물을 따르게 하는 컨트롤을 하면, 그 컨트롤 이벤트가 인터넷을 타고 SmartThings Cloud에게 보내지고, SmartThings Cloud가 Bespoke 정수기에게 물을 따르도록 시킨다. 
+</h3>
+
+<h3 color="gray">
+클라우드 덕분에 유저는 어디서나 스마트폰으로 SmartThings를 열어 IoT 디바이스를 보고 컨트롤할 수 있다. 뿐만 아니라 클라우드로 AI와 웹에 있는 수 많은 데이터를 자동화로 끌어올 수 있다. 그런데 인터넷이 끊기거나 고르지 않을 때 IoT 디바이스의 컨트롤이나 자동화가 늦게 켜지거나 아예 켜지지 않을 수도 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>무엇이 로컬 네트워크일까?</h2>
+
+<h3 color="gray">
+로컬은 SmartThings Hub로 돌아가는 네트워크이다.
+</h3>
+
+<h3 color="gray">
+로컬 네트워크에서는 자동화나 IoT 디바이스의 컨트롤을 SmartThings Hub에서 다이렉트로 돌린다. 허브의 스토리지 메모리에 담겨있는 자동화를 불러와서 때에 맞추어 돌린다.
+</h3>
+
+<h3 color="gray">
+예를 들어, 센서가 감지한 움직임에 따라 조명을 켜는 자동화가 있다면, 해당 규칙이 허브 내부에 저장되어 즉시 실행된다. 이 모든 처리는 클라우드를 거치지 않고 허브 안에서 이루어진다.
+</h3>
+
+
+
+
+
+<h2>클라우드와 로컬은 언제 결정될까?</h2>
+
+<h3>SmartThings에서는 기기나 자동화가 <b>클라우드에서 동작할지, 로컬에서 동작할지</b>가 자동으로 결정된다. 사용자가 직접 선택할 수는 없지만, 다음 요소들에 따라 처리 방식이 달라진다.</h3>
+
+<h3><b>허브 연결 여부</b></h3>
+
+<h3>허브가 없는 경우, 대부분의 기기는 클라우드 기반으로 작동한다. 반면, Hub에 직접 연결된 Zigbee, Z-Wave, Thread 기기는 로컬 처리될 수 있다.</h3>
+
+<h3><b>사용 중인 드라이버</b></h3>
+
+<h3>Edge Driver를 사용하는 기기는 로컬 처리된다. 반면, 구형 DTH(Device Type Handler) 기반 기기는 클라우드에서 처리된다.</h3>
+
+<h3><b>자동화 구성 방식</b></h3>
+
+<h3>자동화에 클라우드 전용 기기(예: Wi-Fi 플러그, 외부 API 연동 서비스)가 포함되어 있다면, 해당 자동화 전체가 클라우드에서 실행된다. 자동화에 포함된 모든 기기와 조건이 로컬 가능해야만 완전한 로컬 자동화가 된다.</h3>
+
+<h3>이러한 기준에 따라, SmartThings는 각 기기와 자동화를 자동으로 클라우드 또는 로컬로 구분해서 처리하게 된다.</h3>
+
+<h2><b>1️⃣ 클라우드와 로컬이란?</b></h2>
+
+스마트홈 시스템에서 기기와 데이터가 처리되는 방식은 <b>클라우드 방식과 로컬 방식</b>으로 나뉜다.
+
+<ul>
+<li><b>클라우드 방식</b>: 모든 데이터 처리가 인터넷을 통해 원격 서버에서 이루어진다.</li>
+<li><b>로컬 방식</b>: 기기가 직접 또는 허브를 통해 데이터를 처리하며, 인터넷 없이도 동작한다.</li>
+</ul>
+
+SmartThings는 처음에는 클라우드 중심의 시스템이었지만, <b>Edge 드라이버를 통해 로컬 처리를 점차 확대</b>하고 있다.
+
+<ul>
+<li><b>클라우드 방식:</b> 모든 명령과 데이터 처리가 인터넷을 통해 원격 서버에서 이루어짐</li>
+<li><b>로컬 방식:</b> 허브 또는 디바이스 자체에서 데이터를 처리하며, 인터넷이 필요하지 않음</li>
+<li>SmartThings는 클라우드 기반 시스템이었으나, <b>Edge 드라이버를 통해 로컬 처리를 지원</b>하기 시작함</li>
+</ul>
+
+<hr />
+
+<h2><b>2️⃣ 클라우드 방식의 원리와 특징</b></h2>
+
+클라우드 방식은 모든 명령과 데이터가 <b>SmartThings 서버로 전송되어 처리된 후, 다시 기기로 전달되는 구조</b>를 따른다.
+
+<h3>✅ <b>클라우드 방식의 장점</b></h3>
+
+✔️ <b>원격 제어 가능</b> → 어디서든 스마트홈을 관리할 수 있다.
+
+✔️ <b>복잡한 연산 지원</b> → AI 분석, 기계 학습 등 고급 기능을 사용할 수 있다.
+
+✔️ <b>펌웨어 및 서비스 업데이트가 간편</b> → 새로운 기능이 빠르게 적용된다.
+
+<h3>❌ <b>클라우드 방식의 단점</b></h3>
+
+⚠️ <b>인터넷이 끊기면 작동 불가</b> → 로컬 백업이 없는 경우 자동화 중단 가능
+
+⚠️ <b>반응 속도가 인터넷 속도에 의존</b> → 딜레이가 발생할 수 있음
+
+⚠️ <b>데이터 보안 우려</b> → 사용자의 데이터가 외부 서버를 거치므로 해킹 위험 존재
+
+<ul>
+<li>✅ 원격 제어 가능, 복잡한 연산 수행 가능</li>
+<li>❌ 인터넷 의존도 높음, 응답 속도 지연 가능</li>
+</ul>
+
+<hr />
+
+<h2><b>3️⃣ 로컬 방식의 원리와 특징</b></h2>
+
+로컬 방식은 허브 또는 개별 기기가 인터넷 없이 데이터를 처리하는 방식이다. <b>SmartThings Hub를 사용하면 Zigbee, Z-Wave 등의 기기가 로컬로 동작할 수 있다.</b>
+
+<h3>✅ <b>로컬 방식의 장점</b></h3>
+
+✔️ <b>인터넷 없이도 동작 가능</b> → 인터넷 장애 시에도 자동화가 유지됨
+
+✔️ <b>빠른 응답 속도</b> → 클라우드를 거치지 않아 딜레이 최소화
+
+✔️ <b>보안 강화</b> → 데이터를 외부 서버로 보내지 않으므로 안전성 증가
+
+<h3>❌ <b>로컬 방식의 단점</b></h3>
+
+⚠️ <b>원격 제어가 어려울 수 있음</b> → 외부에서 접속하려면 추가 설정 필요
+
+⚠️ <b>허브 성능에 따라 제한됨</b> → 연산량이 많으면 허브가 부담을 가질 수 있음
+
+⚠️ <b>지원되는 기기가 제한적</b> → 모든 스마트홈 기기가 로컬 자동화를 지원하는 것은 아님
+
+로컬 자동화의 <b>강점과 제약</b>을 설명한다.
+
+<ul>
+<li>✅ 빠른 반응 속도, 인터넷 없이 작동 가능</li>
+<li>❌ 원격 제어 어려움, 허브 성능에 의존</li>
+</ul>
+
+<hr />
+
+<h2><b>4️⃣ SmartThings에서 클라우드와 로컬의 차이</b></h2>
+
+SmartThings는 기본적으로 클라우드 기반이지만, 일부 자동화와 기기는 로컬 실행이 가능하다.
+
+<ul>
+<li><b>Zigbee, Z-Wave 기기</b> → <b>허브와 직접 통신하여 로컬 자동화 가능</b></li>
+<li><b>Wi-Fi 기기</b> → 대부분 클라우드를 통해 명령을 처리</li>
+<li><b>SmartThings 루틴</b> → 일부는 로컬에서 실행되지만, 특정 조건(클라우드 기반 장치 포함 시)은 클라우드에서 실행됨</li>
+<li><b>Edge 드라이버</b> → 클라우드 기반 DTH(Device Type Handler)에서 점차 로컬 실행 가능한 구조로 전환 중</li>
+<li>SmartThings Hub가 로컬 연산을 지원하는 역할</li>
+<li>Zigbee, Z-Wave 장치는 로컬 처리 가능</li>
+<li>Wi-Fi 기기는 대부분 클라우드 의존</li>
+</ul>
+
+<hr />
+
+<h2><b>5️⃣ 클라우드 방식이 필요한 경우</b></h2>
+
+클라우드 방식이 유리한 사례를 정리한다.
+
+📌 <b>외부에서 기기를 조작해야 하는 경우</b> → 집 밖에서도 스마트홈을 제어하려면 클라우드 필요
+
+📌 <b>고급 AI 및 자동화가 필요한 경우</b> → AI 분석, 머신러닝 기반 자동화는 클라우드에서 수행됨
+
+📌 <b>Wi-Fi 기기 사용 시</b> → 대부분의 Wi-Fi 기반 스마트홈 기기는 클라우드 서버를 거쳐야 함
+
+<hr />
+
+<h2><b>6️⃣ 로컬 자동화가 필요한 경우</b></h2>
+
+로컬 자동화가 유리한 사례를 정리한다.
+
+📌 <b>반응 속도가 중요한 조명, 모션 센서</b> → 즉각적인 반응이 필요할 경우 로컬 실행이 유리
+
+📌 <b>보안이 중요한 도어락, 경보 시스템</b> → 인터넷이 끊겨도 동작해야 하므로 로컬 자동화 필요
+
+📌 <b>인터넷 장애 대비</b> → 인터넷이 없어도 동작해야 하는 필수적인 자동화에는 로컬 방식이 적합
+
+<ul>
+<li>응답 속도가 중요한 <b>조명 자동화, 모션 감지, 보안 시스템</b></li>
+<li>인터넷이 끊겨도 동작해야 하는 <b>스마트홈 핵심 자동화 (예: 재실 감지, 온도 조절 등)</b></li>
+<li>데이터 프라이버시가 중요한 환경</li>
+</ul>
+
+<hr />
+
+<h2><b>7️⃣ SmartThings에서 로컬 자동화를 설정하는 방법</b></h2>
+
+SmartThings에서 로컬 자동화를 활성화하는 방법을 설명한다.
+
+✅ <b>SmartThings Edge 드라이버 사용</b> → 기존 DTH 대신 로컬에서 실행 가능한 Edge 드라이버 설치
+
+✅ <b>Zigbee/Z-Wave 기기 사용</b> → Wi-Fi 기기보다 허브와 직접 연결되는 Zigbee, Z-Wave 기기가 로컬 실행에 적합
+
+✅ <b>허브의 펌웨어 최신 유지</b> → 최신 업데이트가 로컬 실행을 더 안정적으로 지원
+
+✅ <b>SmartThings 루틴 설정</b> → 클라우드 없이 로컬 실행이 가능한 루틴을 구성
+
+<ul>
+<li>SmartThings Edge 드라이버 사용</li>
+<li>로컬 지원 루틴을 확인하여 설정</li>
+<li>Zigbee/Z-Wave 기기 사용 (Wi-Fi 기기는 대부분 클라우드 기반)</li>
+<li>SmartThings Hub를 활용하여 로컬 연산 가능하도록 구성</li>
+</ul>
+
+<hr />
+
+<h2><b>8️⃣ 클라우드와 로컬의 최적의 조합</b></h2>
+
+현실적으로 <b>모든 자동화를 로컬로만 실행하는 것은 어렵다.</b> SmartThings는 클라우드와 로컬을 적절히 조합해야 한다.
+
+💡 <b>클라우드 + 로컬 조합 예시:</b>
+
+<ul>
+<li><b>조명 자동화:</b> 모션 센서 → 로컬 실행 (빠른 반응)</li>
+<li><b>스마트 도어락:</b> 로컬 실행 + 원격 알림 (클라우드 활용)</li>
+<li><b>AI 분석이 필요한 자동화:</b> 클라우드에서 처리 후 허브에 명령 전달</li>
+</ul>
+
+<hr />
+
+<h2><b>📌 결론</b></h2>
+
+🔹 SmartThings는 <b>과거에는 클라우드 중심이었지만, Edge 드라이버 도입 후 로컬 자동화를 확대하고 있다.</b>
+
+🔹 <b>반응 속도와 안정성이 중요한 자동화는 로컬로 실행하는 것이 유리하다.</b>
+
+🔹 <b>반면, 외부 제어나 AI 분석이 필요한 경우 클라우드를 활용해야 한다.</b>
+
+🔹 <b>클라우드와 로컬을 적절히 조합하면 더욱 강력하고 유연한 스마트홈 자동화를 구축할 수 있다.</b> 🚀
+
+<ul>
+<li>SmartThings에서 <b>클라우드와 로컬을 적절히 활용하면 더 빠르고 안정적인 스마트홈을 구축할 수 있다.</b></li>
+<li><b>빠른 응답과 안정성을 원한다면 로컬 기반 자동화를 설정하는 것이 중요</b>하며, 클라우드 방식은 <b>원격 제어나 복잡한 연산이 필요한 경우에 유용</b>하다.</li>
+<li>앞으로 Matter 등의 프로토콜이 확산되면서, SmartThings의 로컬 처리 기능도 더욱 강화될 전망이다. 🚀</li>
+</ul>
+
+
+
+
+
+<h2>모든 기기를 로컬 기반으로 바꾸는 게 좋을까</h2>
+
+필수는 아닙니다. 인터넷 기반의 기기도 다양한 기능과 확장성을 제공합니다. 그러나 안정성과 반응 속도를 중시한다면 주요 센서와 스위치 정도는 로컬 기반(Zigbee, Z-Wave, Edge Driver 사용)으로 구성하는 것이 좋습니다.
+
+<h2>Edge Driver로 붙인 디바이스로 만든 자동화는 로컬로 돌아가나요?</h2>
+
+대부분 그렇지만, 100%는 아닙니다. Edge Driver를 사용하는 기기 간의 자동화는 로컬로 실행되지만, 자동화에 클라우드 기반 기기(예: 삼성 계정 연동 가전, Wi-Fi 기반 IoT)나 외부 서비스가 포함되면 그 자동화는 클라우드로 처리됩니다.
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/how-to/galaxy-upcycle.html"><span class="muted small">← 이전 문서</span><strong>Galaxy Upcycle</strong></a><a class="pager-card pager-next" href="../../docs/optimization/hub-placement.html"><span class="muted small">다음 문서 →</span><strong>허브 위치 선정</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

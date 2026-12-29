@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>허브를 SmartThings에 붙이는 법 · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link active">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>SmartThings를 쓰는 법</span>
+        <span>/</span>
+        <strong>허브를 SmartThings에 붙이는 법</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">SmartThings를 쓰는 법</span>
+          <h1>허브를 SmartThings에 붙이는 법</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2025.03.02. 에 업데이트 됨)
+</p>
+
+
+
+<h3 color="gray">
+스마트홈을 구축하기 위한 첫걸음은 <b>SmartThings 허브를 추가하는 것</b>이다.
+</h3>
+
+<h3 color="gray">
+<b>허브는 스마트홈의 머리가 되는 디바이스이다. 허브는</b> 여러 IoT 기기들을 SmartThings에 붙이고 자동화될 수 있도록 도와준다. 
+</h3>
+
+<h3 color="gray">
+따라서 <a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a>는 SmartThings에 붙일 첫 번째 IoT 디바이스이다.
+</h3>
+
+
+
+
+
+<h2>허브가 무엇인가요?</h2>
+
+<div class="callout-box"><a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue">무엇이 허브일까? </span></a></div>
+
+
+
+
+
+
+
+<h2>허브를 SmartThings에 붙이려면 있어야 하는 것</h2>
+
+<h3 color="gray">
+허브를 붙이기 앞서 있어야 하는 것은 다음과 같다.
+</h3>
+
+
+
+<h3>
+SmartThings 애플리케이션 
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/install-smartthings.html"><span class="notion-blue">SmartThings를 설치하기</span></a></div>
+
+
+
+<h3>SmartThings Hub</h3>
+
+<div class="callout-box"><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue">SmartThings Hub</span></a></div>
+
+
+
+<h3>공유기(무선 AP) 또는 LAN 케이블</h3>
+
+<h3 color="gray">
+SmartThings Hub는 인터넷을 거쳐서 SmartThings Cloud에 붙는다. 따라서 <b>유선 또는 무선으로 </b>허브에 인터넷을 연결할 수 있다.
+</h3>
+
+<h3 color="gray">
+LAN 케이블은 허브를 이더넷 케이블로 연결하는 것이다. 
+</h3>
+
+<h3 color="gray">
+공유기는 허브를 Wi-Fi 무선 AP로 연결하는 것이다.
+</h3>
+
+
+
+
+
+
+
+<h2>허브를 붙이기 앞서 알아보면 좋은 것</h2>
+
+
+
+<h3>SmartThings Hub를 어디에 두면 좋을까?</h3>
+
+<div class="callout-box"><a href="../../docs/optimization/hub-placement.html"><span class="notion-blue">SmartThings Hub를 어디에 두면 좋을까?</span></a></div>
+
+
+
+
+
+
+
+<h2>허브를 붙이는 법</h2>
+
+<h3 color="gray">
+모든 것을 갖추었다면 SmartThings에 허브를 붙이는 프로세스를 시작할 수 있다. 디테일한 프로세스는 아래와 같다.
+</h3>
+
+
+
+<h3><b><span class="notion-blue"><code>STEP 1</code></span></b><b><span class="notion-blue">  </span></b><span class="notion-blue">허브에 파워 케이블을 꼽기</span></h3>
+
+<h3 color="gray">
+허브에 파워 케이블을 꼽으면 허브가 켜짐과 함께 페어링 모드에 들어간다. 
+</h3>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/smartthings-station-plug-in-shor.png" alt="SmartThings Station에 삼성 25W PD 충전기를 파워 케이블로 꼽아서 허브를 켜고 있다. 가까이에 무선 AP 공유기가 있다면 W" loading="lazy" /><figcaption>SmartThings Station에 삼성 25W PD 충전기를 파워 케이블로 꼽아서 허브를 켜고 있다. 가까이에 무선 AP 공유기가 있다면 Wi-Fi에 페어링 할 수 있다.</figcaption></figure>
+
+<h3 color="gray">
+무선 페어링을 하고 싶다면 파워 플러그와 Wi-Fi 공유기와 가까운 곳에 허브를 두어야 한다.
+</h3>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/hub/smartthings20hub.png" alt="SmartThings Hub V3에 파워 커넥터와 LAN 케이블을 꼽아서 허브를 켜고 있다" loading="lazy" /><figcaption>SmartThings Hub V3에 파워 커넥터와 LAN 케이블을 꼽아서 허브를 켜고 있다</figcaption></figure>
+
+<h3 color="gray">
+유선 페어링을 하고 싶다면 파워 플러그와 LAN 케이블과 가까운 곳에 허브를 두어야 한다. <span><u>유선 페어링을 할 때는 허브에 LAN 케이블을 꽂아야 한다.</u></span>
+</h3>
+
+
+
+<h3><b><span class="notion-blue"><code>STEP 2</code></span></b><b><span class="notion-blue">  </span></b><span class="notion-blue">허브 찾기</span></h3>
+
+<h3 color="gray">
+허브 찾기는 SmartThings에 허브를 붙이는 첫번째 프로세스이다.
+</h3>
+
+<h3 color="gray">
+허브는 켜졌을 때 바로 페어링 모드에 들어간다. 페어링 모드가 켜지면 SmartThings에 허브를 붙일 수 있다.
+</h3>
+
+
+
+<h3 color="gray">
+SmartThings는 허브를 알아서 찾는다. 
+</h3>
+
+<h3 color="gray">
+Galaxy를 들고 허브에 가까이 다가가면 알아서 ‘주변 기기 찾기’가 팝업으로 뜬다. 주변 기기 찾기에서 [지금 추가]를 눌러서 페어링에 들어간다.
+</h3>
+
+<h3 color="gray">
+그 밖에도, 사람이 손을 움직여 허브를 찾을 수 있는 방법은 2가지가 있다.
+</h3>
+
+<details><summary><span class="notion-gray">QR코드 스캔</span></summary><div><h3 color="gray">
+QR코드를 찍어서 온보딩 프로세스를 들어갈 수 있다. 
+</h3>
+
+<h3 color="gray">
+SmartThings의 [추가(+)] → [기기 추가] → [QR 코드 스캔]을 누른 다음에 허브의 QR코드를 카메라 뷰파인더로 찍으면 허브를 찾아낸다.
+</h3>
+
+<h3 color="gray">
+QR코드는 허브의 바닥 쪽에 있다.
+</h3></div></details>
+
+<details><summary><span class="notion-gray">주변 검색</span></summary><div><h3 color="gray">
+주변 검색으로 온보딩 프로세스를 들어갈 수 있다. 
+</h3>
+
+<h3 color="gray">
+SmartThings의 [추가(+)] → [기기 추가] → [주변 검색]를 누르면 허브를 찾아낸다.
+</h3></div></details>
+
+
+
+<h3><b><span class="notion-blue"><code>STEP 3</code></span></b><b><span class="notion-blue">  </span></b><span class="notion-blue">허브의 온보딩 프로세스 따르기</span></h3>
+
+<h3 color="gray">
+<a href="../../docs/glossary/smartthings.html"><span class="notion-blue-bg">SmartThings</span></a>에 보여지는 허브의 온보딩 프로세스를 따라서 <a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a>를 붙이세요.
+</h3>
+
+
+
+
+
+
+
+<h2>허브의 첫 페어링이 안돼요</h2>
+
+
+
+<h3><b><span class="notion-blue"><code>STEP 1</code></span></b><b><span class="notion-blue">  스마트폰을 허브에 가까이 두고 페어링을 해 보기</span></b></h3>
+
+<h3 color="gray">
+허브와 스마트폰 사이의 근접 통신 프로토콜의 세기가 여릴 때, 주변 기기 찾기가 어려워진다.
+</h3>
+
+<h3 color="gray">
+<b>허브와 스마트폰을 되도록 가까운 위치에서 페어링을 해 보는 것을 추천한다.</b>
+</h3>
+
+
+
+<h3><b><span class="notion-blue"><code>STEP 2</code></span></b><b><span class="notion-blue">  파란 불의 깜빡임이 멈출 때 까지 페어링을 멈추고 기다리기</span></b></h3>
+
+<h3 color="gray">
+허브의 파란 불이 주변 기기 찾기를 하지 않을 때에도 깜빡인다면 허브가 부팅을 하고 있을 수 있다.
+</h3>
+
+<h3 color="gray">
+SmartThings 허브는 부팅을 할 때, 업데이트를 할 때, 주변 기기를 찾을 때 파란 불이 깜빡인다. 부팅이 끝나면 파란 불의 깜빡임이 멈추게 되어 페어링을 할 수 있게 된다.
+</h3>
+
+
+
+<h3><b><span class="notion-blue"><code>STEP 3</code></span></b><b><span class="notion-blue">  허브를 리셋 해 보기</span></b></h3>
+
+<h3 color="gray">
+허브의 시스템인 Hub Core가 꼬였을 수 있다.
+</h3>
+
+<h3 color="gray">
+허브 마다 있는 reset 버튼을 누르면 허브를 리셋할 수 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>허브가 이미 있었어요. 새 허브를 메인 허브로 바꾸고 싶어요.</h2>
+
+<div class="callout-box"><a href="../../docs/optimization/replace-hub.html"><span class="notion-blue">허브를 교체하기</span></a></div>
+
+
+
+
+
+
+
+<h2>Map View에 허브를 가져오기</h2>
+
+<h3 color="gray">
+허브가 SmartThings에 붙으면 [기기] 탭에 허브가 나타난다. 이제 허브로 수 많은 IoT 디바이스를 붙일 준비가 되었다.
+</h3>
+
+<h3 color="gray">
+그런데 IoT 디바이스를 붙이기 앞서 SmartThings Hub<b>를 집 안의 네트워크가 잘 퍼질 수 있는 알맞은 방과 자리에 놓아야 허브가 일을 잘 할 수 있다.</b>
+</h3>
+
+<h3 color="gray">
+SmartThings의 <b>Map View</b>를 쓰면 허브를 집 안의 제 위치에 놓고, 앞으로 디바이스들을 하나씩 더하는 것에 도움이 된다.
+</h3>
+
+<h3 color="gray">
+다음 글인 Map View ㅇㅇㅇ 에서 알아볼 수 있다.
+</h3>
+
+
+
+
+
+
+
+<hr />
+
+<h3 color="gray">
+<span class="notion-gray"> </span><span class="notion-gray"></span><span class="notion-gray"> SmartThings를 쓰는 법</span>
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><div class="callout-box"><a href="../../docs/how-to/create-map-view.html"><span class="notion-blue">Map View 만들기</span></a></div></div><div class="notion-col"><div class="callout-box">쓰는 중</div></div></div>
+
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/how-to/create-map-view.html"><span class="muted small">← 이전 문서</span><strong>Map View 만들기</strong></a><a class="pager-card pager-next" href="../../docs/how-to/invite-members.html"><span class="muted small">다음 문서 →</span><strong>멤버 초대 및 권한</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab active">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

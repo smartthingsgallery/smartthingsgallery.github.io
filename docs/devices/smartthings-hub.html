@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartThings Hub · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link active">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>IoT 디바이스 가이드</span>
+        <span>/</span>
+        <strong>SmartThings Hub</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">IoT 디바이스 가이드</span>
+          <h1>SmartThings Hub</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2025.05.24. 에 업데이트 됨)
+</p>
+
+
+
+<h3 color="gray">
+<b>SmartThings Hub는 </b><a href="../../docs/glossary/smartthings.html"><span class="notion-blue-bg">SmartThings</span></a><b>의 </b><a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue-bg">허브</span></a>이다. 
+</h3>
+
+
+
+
+
+
+
+<h2>무엇이 허브일까?</h2>
+
+<div class="callout-box"><a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue">무엇이 허브일까?</span></a></div>
+
+
+
+
+
+
+
+<h2>SmartThings Hub가 허브로써 하는 일</h2>
+
+<h3 color="gray">
+SmartThings Hub는 <a href="../../docs/glossary/smartthings.html"><span class="notion-blue-bg">SmartThings</span></a>로 지은 스마트홈의 <a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue-bg">허브</span></a>가 된다. 
+</h3>
+
+<h3 color="gray">
+아래의 그림에서 <a href="../../docs/glossary/smartthings.html"><span class="notion-blue-bg">SmartThings</span></a>에서의 SmartThings Hub의 포지션을 알 수 있다. 
+</h3>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/smartthings-2025-4k.png" alt="SmartThings Hub는 SmartThings의 짜임새에서 SmartThings 클라우드와 IoT 디바이스의 사이에 있다." loading="lazy" /><figcaption>SmartThings Hub는 SmartThings의 짜임새에서 SmartThings 클라우드와 IoT 디바이스의 사이에 있다.</figcaption></figure>
+
+<h3 color="gray">
+SmartThings 에코시스템은 크게 세 가지 계층으로 나눌 수 있다. 
+</h3>
+
+<h3 color="gray">
+세 가지 계층의 가운데에 있는 SmartThings Hub는 클라우드와 IoT 디바이스의 사이에서 둘을 잇는 다리가 된다.
+</h3>
+
+
+
+<h3>모든 SmartThings Hub가 하는 것</h3>
+
+<h3 color="gray">
+모든 SmartThings Hub는 <a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue-bg">허브</span></a>의 일을 한다. 이 것은 <a href="../../docs/glossary/hub-core.html"><span class="notion-blue-bg">Hub Core</span></a>가 SmartThings Hub에 시스템 소프트웨어로 깔려있기 때문이다.
+</h3>
+
+<div class="callout-box"><a href="../../docs/glossary/hub-core.html"><span class="notion-blue">Hub Core</span></a></div>
+
+
+
+<h3>허브마다 하는 서로 다른 일들</h3>
+
+<h3 color="gray">
+SmartThings Hub는 <a href="../../docs/glossary/hub-core.html"><span class="notion-blue-bg">Hub Core</span></a>의 일을 할 뿐만 아니라 허브마다 제각각 다른 일을 하기도 한다.
+</h3>
+
+<h3 color="gray">
+그 것은, SmartThings Hub가 <a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue-bg">허브</span></a>의 일에 더해서, 저마다 어떠한 다른 쓰임새도 가지고 있을 때도 있기 때문이다. 
+</h3>
+
+<h3 color="gray">
+다른 일 없이 오로지 <a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue-bg">허브</span></a>의 일을 하는 SmartThings Hub도 있다.
+</h3>
+
+
+
+
+
+
+
+<h2><b>SmartThings Hub의 하이브리드 네트워크의 생김새</b></h2>
+
+<h3 color="gray">
+SmartThings Hub의 네트워크는 하이브리드 네트워크이다. 
+</h3>
+
+<h3 color="gray">
+하이브리드 네트워크는 여러가지의 네트워크의 생김새가 모여 있는 토폴로지이다. 토폴로지는 네트워크의 생김새를 뜻한다.
+</h3>
+
+<h3 color="gray">
+SmartThings Hub가 뿌리는 IoT 프로토콜로 만들어진 네트워크 토폴로지는 허브에 여러 디바이스가 직접 붙을 때도 있고, 디바이스와 디바이스 사이의 메시 네트워크가 만들어지기도 한다. 
+</h3>
+
+<h3 color="gray">
+허브에 붙은 IoT 디바이스들은 SmartThings Hub를 가운데에 두고 만들어진 하이브리드 네트워크를 따라 데이터를 주고 받는다.
+</h3>
+
+
+
+<h3 color="gray">
+하이브리드 네트워크의 안에 있는 토폴로지는 <b>스타, 메시, 트리로 모두 3가지가 있다.</b>
+</h3>
+
+
+
+<div class="callout-box"><a href="../../docs/glossary/zigbee.html"><span class="notion-blue">스타 네트워크</span></a></div>
+
+<div class="callout-box"><a href="../../docs/glossary/hub-core.html"><span class="notion-blue">메시 네트워크</span></a></div>
+
+<div class="callout-box"><a href="../../docs/glossary/hub-core.html"><span class="notion-blue">트리 네트워크</span></a></div>
+
+
+
+<h3 color="gray">
+SmartThigns Hub의 하이브리드 네트워크 토폴로지는 <b>프로토콜과 디바이스의 거리를 따졌을 때 가장 좋은 것으로 알아서 짜여진다.</b>
+</h3>
+
+<h3 color="gray">
+이렇게 짜여진 네트워크 토폴로지는 셀프 힐링(self-healing)이 되며, 네트워크의 걸림돌을 피하고 네트워크의 에러와 장애를 스스로 이겨내는 힘이 있다.
+</h3>
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/hub/smartthings-hub-000-samsung-gala.png" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/hub/smartthings-hub-001-samsung-gala.png" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<p color="gray" />
+
+<h3 color="gray">
+모든 SmartThings 유저는 SmartThings Hub의 하이브리드 네트워크의 토폴로지의 생김새를 눈으로 볼 수 있다. SmartThings에서 허브에 붙은 IoT 디바이스의 연결 경로 메뉴에는 허브로부터 IoT 디바이스까지의 토폴로지를 볼 수 있다. 
+</h3>
+
+
+
+
+
+
+
+<h2><b>SmartThings Hub는 어디에 두면 좋을까?</b></h2>
+
+<div class="callout-box"><a href="../../docs/optimization/hub-placement.html"><span class="notion-blue">SmartThings Hub는 어디에 두면 좋을까?</span></a></div>
+
+
+
+
+
+
+
+<h2>SmartThings Hub를 쓰는 법</h2>
+
+<h3>허브를 SmartThings에 붙이기</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">허브를 SmartThings에 붙이기</span></a></div>
+
+
+
+<h3>허브에 IoT 디바이스 붙이기</h3>
+
+
+
+<h3>허브에서 실행되는 루틴 만들기</h3>
+
+
+
+<h3>허브에 Edge Driver를 깔기</h3>
+
+
+
+<h3>허브 그룹 만들기</h3>
+
+
+
+
+
+<h3>허브의 Wi-Fi를 바꾸기</h3>
+
+
+
+<h3>허브를 초기화하기</h3>
+
+
+
+<h3>허브를 교체하기</h3>
+
+<div class="callout-box"><a href="../../docs/optimization/replace-hub.html"><span class="notion-blue">허브를 교체하기</span></a></div>
+
+
+
+<h3>허브 업데이트 받는 법</h3>
+
+
+
+
+
+
+
+<h2><b>SmartThings Hub를 빠르게 만드는 법</b></h2>
+
+<h3>허브의 채널 튜닝하기</h3>
+
+<div class="callout-box"><a href="../../docs/optimization/channel-tuning.html"><span class="notion-blue">허브의 채널 튜닝하기</span></a></div>
+
+
+
+<h3>루틴 쪼개는 법</h3>
+
+
+
+
+
+
+
+<h2>SmartThings Hub에서 일어난 문제 해결</h2>
+
+
+
+<h3>허브에 IoT 디바이스의 페어링이 안되는데 어떻게 하죠?</h3>
+
+<div class="callout-box"><a href="../../docs/wizard/pairing-troubleshoot.html">허브에 IoT 디바이스의 페어링이 안되는데 어떻게 하죠? </a></div>
+
+
+
+<h3>Edge driver가 안 깔리는데 어떻게 하죠?</h3>
+
+<div class="callout-box"><a href="../../docs/wizard/edge-driver-error.html">Edge driver가 안 깔리는데 어떻게 하죠? </a></div>
+
+
+
+
+
+
+
+<h2>SmartThings Hub의 리스트</h2>
+
+<p color="gray">
+(2025.02.20. 에 업데이트 됨)
+</p>
+
+<h3 color="gray">
+SmartThings Hub는  SmartThings, Samsung, Aeotec, Vodafone 등 여러 브랜드에서 나온다. 모든 SmartThings Hub의 리스트는 다음과 같다.
+</h3>
+
+
+
+<h3 color="gray">
+SmartThings의 허브
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">SmartThings Station</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">SmartThings Hub V3</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">SmartThings Hub V2</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">SmartThings Wi-Fi</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">SmartThings Dongle</span></a></div>
+
+<p color="gray" />
+
+<h3 color="gray">
+삼성전자의 허브 
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M9</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M8</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">뷰피니티 S8</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">BESPOKE AI 콤보 2025 WD90F25A</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 OLED 2024 S90D 시리즈</span></a><span class="notion-blue"> </span></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 OLED 2024 S85D 시리즈</span></a><span class="notion-blue"> </span></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 OLED 2023 S95C 시리즈</span></a><span class="notion-blue"> </span></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 OLED 2023 S90C 시리즈</span></a><span class="notion-blue"> </span></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 OLED 2023 S85C 시리즈</span></a><span class="notion-blue"> </span></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2024 QND900 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2024 QND800 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2023 QNC900 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2023 QNC800 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2023 QNC700 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2024 QND90 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2024 QND85 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2023 QNC95 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2023 QNC90 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2023 QNC85 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2023 QNC83 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2024 QD80 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2024 QD70 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2024 QDE1 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2023 QC80 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2023 QC70 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2024 QCE1 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Frame 2024 (LSD03)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Terrace 2024 65인치 (LST9D)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Terrace 2024 55인치 (LST7D)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 사운드바 HW-Q990D</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 사운드바 HW-Q990C</span></a></div>
+
+
+
+<h3 color="gray">
+삼성전자의 SmartThings Dongle 지원 디바이스
+</h3>
+
+<h3 color="gray">
+SmartThings Dongle을 연결하면 허브가 되는 디바이스이다. Hub Core가 깔려 있다.
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">오디세이 Ark 2세대 G9 (G97NC)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">오디세이 OLED G9 2024 (G95SD)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">오디세이 OLED G9 2023 (G95SC)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">오디세이 OLED G8 2024 34인치 (G85SD)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">오디세이 OLED G8 2024 32인치 (G80SD)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">오디세이 Neo G7 2023 (G70NC)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">오디세이 G7 (G70D)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">뷰피니티 S9 (S90PC)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M8 2022 (M70D)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M7 2024 (M70D)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M7 2023 (M70C)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M7 2022 (M70B)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M5 2024 (M50D)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M5 2023 (M50C)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">스마트 모니터 M5 2022 (M50B)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">BESPOKE AI Family Hub 2024</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">BESPOKE Family Hub 2023</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">BESPOKE Family Hub 2022</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">BESPOKE Family Hub 2021</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">BESPOKE Family Hub 2020</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Family Hub 2019</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Family Hub 2018 T9000</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Premiere 9 4K 2024 (LPU9DS)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Premiere 7 4K 2024 (LPU7DS)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Serif 2024 (LSD01)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Frame 2023 (LS03C)</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Freestyle 2세대</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">The Freestyle</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">Music Frame</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Micro LED</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 OLED 2022 S90B 시리즈</span></a><span class="notion-blue"> </span></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2022 QNB900 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2022 QNB800 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 8K 2022 QNB700 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2022 QNB95 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2022 QNB90 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 NeoQLED 4K 2022 QNB85 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2022 QB80 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2022 QB70 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 QLED 4K 2022 QB60 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2024 DU9000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2024 DU8000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2024 DU7000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2024 DU7000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2024 DU6000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2023 CU8000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2023 CU7000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Crystal UHD 2023 BU8000 시리즈</span></a></div>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">삼성 Family Hub</span></a></div>
+
+
+
+<h3 color="gray">
+Aeotec의 허브
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">Aeotec Smarthome Hub</span></a></div>
+
+<h3 color="gray">
+Vodafone의 허브
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">Vodafone V-Home hub</span></a></div>
+
+
+
+
+
+
+
+
+
+<h2><b>어떤 SmartThings Hub를 골라야 할까?</b></h2>
+
+<h3 color="gray">
+SmartThings Hub의 모든 <a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue-bg">허브</span></a>가 같은 일을 하는 것은 아니며, 프로토콜과 퍼포먼스에서 다르다. <br />
+</h3>
+
+<div class="notion-table-wrap"><table class="notion-table">
+<colgroup>
+<col width="104" />
+<col width="123" />
+<col width="78.28125" />
+<col width="87" />
+<col width="51" />
+<col width="59.328125" />
+</colgroup>
+<tr>
+<td>
+<b>허브</b>
+</td>
+<td>
+<b>프로토콜</b>
+</td>
+<td>
+<b>DBM</b>
+</td>
+<td>
+<b>CPU</b>
+</td>
+<td>
+<b>RAM</b>
+</td>
+<td>
+<b>메모리</b>
+</td>
+</tr>
+<tr>
+<td>
+<b>SmartThings Hub가 들어간 삼성 디바이스</b>
+</td>
+<td>
+Galaxy Find Network, Zigbee, Thread, Matter
+</td>
+<td>
+디바이스마다 다름
+</td>
+<td>
+디바이스마다 다름
+</td>
+<td>
+디바이스마다 다름
+</td>
+<td>
+디바이스마다 다름
+</td>
+</tr>
+<tr>
+<td>
+<b>SmartThings Station</b>
+</td>
+<td>
+Galaxy Find Network, Zigbee, Thread, Matter
+</td>
+<td>
+19
+</td>
+<td>
+NXP MCIMX6L2(1GHz)
+</td>
+<td></td>
+<td>
+4 GB
+</td>
+</tr>
+<tr>
+<td>
+<b>SmartThings Hub V3</b>
+</td>
+<td>
+Z-Wave, Zigbee, Thread, Matter
+</td>
+<td>
+9.7
+</td>
+<td>
+NXP MCIMX6Y1(500MHz)
+</td>
+<td>
+256MB
+</td>
+<td>
+4 GB
+</td>
+</tr>
+<tr>
+<td>
+<b>Aeotec SmartHome Hub</b>
+</td>
+<td>
+Z-Wave, Zigbee, Thread, Matter
+</td>
+<td>
+9.7
+</td>
+<td>
+NXP MCIMX6Y1(500MHz)
+</td>
+<td>
+256MB
+</td>
+<td>
+4 GB
+</td>
+</tr>
+<tr>
+<td>
+<b>SmartThings Wi-Fi Pro</b>
+</td>
+<td>
+Z-Wave, Zigbee
+</td>
+<td>
+17.34
+</td>
+<td>
+Qualcomm IPQ8065
+</td>
+<td>
+1GB
+</td>
+<td>
+4 GB
+</td>
+</tr>
+<tr>
+<td>
+<b>SmartThings Wi-Fi </b>
+</td>
+<td>
+Z-Wave, Zigbee
+</td>
+<td>
+17.5
+</td>
+<td>
+Qualcomm IPQ4019
+</td>
+<td>
+512MB 
+</td>
+<td>
+4 GB 
+</td>
+</tr>
+<tr>
+<td>
+<b>SmartThings Hub V2</b>
+</td>
+<td>
+Z-Wave, Zigbee
+</td>
+<td>
+13.6
+</td>
+<td>
+NXP MCIMX6L2(1GHz)
+</td>
+<td>
+512MB
+</td>
+<td>
+612
+</td>
+</tr>
+</table></div>
+
+
+
+<h3 color="gray">
+<a href="../../docs/getting-started/what-is-hub.html"><span class="notion-blue-bg">허브</span></a>는 스마트홈의 확장성, 디바이스 호환성, <b>자동화의 스피드를 </b>생각해서 고르는 것이 좋다.
+</h3>
+
+<h3 color="gray">
+네트워크의 세기를 알려면 허브의 dBm을 살펴 보면 도움이 된다. dBm이 높을수록 네트워크 시그널이 세진다. 따라서 네트워크가 지나가는 길에 걸림돌이 많은 집에서는 허브의 dbm이 높은 것이 좋다. 그런데 여러 IoT 디바이스가 이어진 메시 네트워크가 커질 수록 적은 dBm으로도 집의 구석구석을 커버할 수 있다. 그 이유는 리피팅을 하는 여러 IoT 디바이스 덕분에 네트워크가 걸림돌에 가려서 닿지 않았던 곳에 닿아서 네거티브 스페이스가 없어지기 때문이다. 
+</h3>
+
+<h3 color="gray">
+Z-Wave 기기를 쓰려면 Z-Wave를 서포트하는 허브를 골라야 한다. SmartThings Hub는 대부분 <b>Zigbee, Thread, Matter</b> 같은 최신 프로토콜을 서포트 하지만, <b>Z-Wave</b>는 몇몇 허브에서만 서포트 하기 때문이다. Z-Wave 없이 스마트홈을 만들려면 다른 허브도 좋은 선택이 될 수 있다.
+</h3>
+
+<h3 color="gray">
+퍼포먼스에 있어서 <b>TV 허브</b>는 가장 빠르고 강력한 퍼포먼스를 갖고 있으며,<b> 자동화 스피드</b>에서 좋다. 다음으로는 SmartThings Station, 그 다음으로는 SmartThings Hub V3과 Aeotec Smarthome Hub가 있다.
+</h3>
+
+
+
+
+
+
+
+<h2><a href="../../docs/resources/community-sites.html"><span class="notion-blue-bg">스마트싱스 갤러리</span></a>에서 추천하는 허브</h2>
+
+<h3 color="gray">
+스마트싱스 갤러리에서는 <b>SmartThings Station</b>을 가장 추천하는 허브로 꼽는다.
+</h3>
+
+<h3 color="gray">
+SmartThings Station은 Zigbee, <b>Galaxy Find Network, </b>Matter, Thread와 같은 프로토콜을 갖추고 있다. 좋은 퍼포먼스와 함께 IoT <b>무선 충전기와 IoT 버튼도 있어 여러 자동화에 쓰일 수 있다.</b>
+</h3>
+
+<h3 color="gray">
+그래서 많은 SmartThings 유저가 스마트홈의 허브로 SmartThings Station을 고르고 있다.
+</h3>
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/glossary/community-terms.html"><span class="muted small">← 이전 문서</span><strong>커뮤니티 용어</strong></a><a class="pager-card pager-next" href="../../docs/devices/smartthings-station.html"><span class="muted small">다음 문서 →</span><strong>SmartThings Station</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edge driver가 안 깔리는데 어떻게 하죠? · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>빠른 시작 마법사</span>
+        <span>/</span>
+        <strong>Edge driver가 안 깔리는데 어떻게 하죠?</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">빠른 시작 마법사</span>
+          <h1>Edge driver가 안 깔리는데 어떻게 하죠?</h1>
+        </div>
+        <div class="article-body">
+          <div class="notion-columns" style="grid-template-columns:81.25fr 18.75fr;"><div class="notion-col">### <b><span class="notion-gray">“Edge driver가 안 깔리는데 어떻게 하죠?”</span></b></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/wizard/user-avatar.webp" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<hr />
+
+<div class="notion-columns" style="grid-template-columns:12.50fr 87.50fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/wizard/guide-avatar.png" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col">### <b><span class="notion-blue">“2가지의 솔루션을 찾았어요.</span></b><span class="notion-blue">”</span>
+
+
+
+<details><summary>User does not have any hubs</summary><div><h3 color="gray">
+<b>SmartThings Edge Driver를 받을 때, 허브가 없으면 뜨는 에러 메시지</b>다. 
+</h3>
+
+<h3 color="gray">
+SmartThings Edge Driver를 쓰려면 <b>반드시 허브가 필요하다. 따라서 </b>SmartThings Hub를 SmartThings에 붙인 뒤에 SmartThings Edge Driver를 받아야 한다.
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">허브를 SmartThings에 붙이기</span></a></div></div></details>
+
+<details><summary>BadRequestError: Hub does not support edge drivers</summary><div>### <b>1. SmartThings Hub의 펌웨어 업데이트를 기다린다</b>
+
+<h3 color="gray">
+<b>허브가 자동으로 최신 펌웨어 업데이트를 진행하는 동안 Edge 드라이버를 설치하면 에러가 나올 수 있다.</b>
+</h3>
+
+<h3 color="gray">
+<b>SmartThings의 [기기]에서 허브 카드를 누르면 허브가 펌웨어 업데이트를 하고 있는 지를 알 수 있다. 허브의 펌웨어 업데이트가 끝나면 Edge Driver를 받을 수 있다.</b>
+</h3>
+
+
+
+<h3>
+<b>2. SmartThings Hub의 Wi-Fi의 주파수를 5GHz에서 2.4Ghz로 바꾸기</b> 
+</h3>
+
+<h3 color="gray">
+SmartThings Hub가 연결된 <b>5GHz 주파수의 Wi-Fi는 많은 케이스에서 2.4Ghz보다 불안정하다. </b>
+</h3>
+
+<h3 color="gray">
+<b>SmartThings의 허브에서 [설정]</b> → [Wi-Fi] → [<b>Wi-Fi 네트워크 변경]을 눌러서 네트워크를 2.4GHz Wi-Fi 로 바꾼 뒤 허브를 다시 페어링</b>한다.
+</h3>
+
+
+
+<h3>3. 허브에 설치된 Edge 드라이버의 수를 줄인다.</h3>
+
+<h3 color="gray">
+허브의 스토리지를 넘어설 만큼 <b>Edge 드라이버의 가지 수가 많으면 새로운 Edge Driver를 받을 수 없게 된다.</b>
+</h3>
+
+<h3 color="gray">
+<b>SmartThings에서는 공식적으로 허브에 Edge Driver를 얼마나 받을 수 있는지 알 수 있는 리미트를 알리지 않았지만, 20개보다 많은 드라이버를 깔면 에러가 날 수 있다.</b>
+</h3>
+
+
+
+<h3><b>4. 기다려본다</b></h3>
+
+<h3 color="gray">
+허브가 많은 디바이스를 처리하거나, 과부하 상태일 때 네트워크 에러가 일어나면 Edge Driver를 제대로 받지 못할 수 있다.
+</h3>
+
+
+
+<h3><b>5. 허브를 초기화한 뒤 SmartThings에 다시 붙이기</b></h3>
+
+<h3 color="gray">
+SmartThings Hub의 시스템인 Hub Core에서 문제가 일어나면 허브가 제대로 돌아가지 않거나, Edge Driver가 깔리지 않을 수 있다. 이 때는 허브를 <b>초기화한 뒤 S</b>martThings에 다시 붙여야 한다.
+</h3>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">허브를 SmartThings에 붙이기</span></a></div>
+
+
+
+<h3><b>6. SmartThings CLI로 허브에 엣지 드라이버를 밀어넣기</b></h3>
+
+<h3><b><span class="notion-blue"><code>STEP 1</code></span></b><b><span class="notion-blue"> </span></b><b><span class="notion-gray"> 엣지 드라이버의 소스 파일을 Github에서 다운로드 한다.</span></b></h3>
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/image-4.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/image-6.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+<h3 color="gray">
+<b><span class="notion-blue"><code>STEP 1</code></span></b><b><span class="notion-blue">  </span></b>SmartThings CLI의 <a href="https://github.com/SmartThingsCommunity/smartthings-cli/releases" target="_blank" rel="noopener noreferrer"><span class="notion-blue">최신 릴리스를</span></a> 컴퓨터에 설치한다.
+</h3>
+
+
+
+<div class="callout-box">SmartThings CLI를 설치하기</div>
+
+<h3 color="gray">
+<b><span class="notion-blue"><code>STEP 2</code></span></b><b><span class="notion-blue">  </span></b>명령 프롬프트 터미널 cmd를 열고 다음 명령어를 친다.
+</h3>
+
+``<code>powershell
+smartthings devices
+</code>`<code>
+
+
+
+1. CLI의 <a href="https://github.com/SmartThingsCommunity/smartthings-cli/releases" target="_blank" rel="noopener noreferrer">최신 릴리스를</a>
+   <p>
+   다운로드하여 특정 폴더에 저장하세요.
+   </p>
+2. 터미널에서 해당 폴더를 열고 다음과 같은 간단한 명령을 실행하세요.<code>smartthings devices</code>
+
+참고: 저장된 파일을 참조해야 한다는 점을 기억하세요.<br />• Unix의 <code>./</code>경우 .가 필요합니다 <code>smartthings</code>. (이 <a href="https://community.smartthings.com/t/announcement-smartthings-edge-for-devices-and-automations/229555/224" target="_blank" rel="noopener noreferrer">게시물</a> 참조 )<br />• Windows의 경우 대신 <code>smartthings</code>다음을 사용해야 합니다.<code>smartthings.exe</code>
+
+<ul>
+<li>• <code>./smartthings</code><a href="https://community.smartthings.com/t/announcement-smartthings-edge-for-devices-and-automations/229555/224" target="_blank" rel="noopener noreferrer">게시물</a></li>
+</ul>
+  <p>
+  Unix의
+  </p>
+
+  <p>
+  경우 .가 필요합니다
+  </p>
+
+  <p>
+  . (이
+  </p>
+
+  <p>
+  참조 )
+  </p>
+<ul>
+<li>• <code>smartthingssmartthings.exe</code></li>
+</ul>
+  <p>
+  Windows의 경우 대신
+  </p>
+
+  <p>
+  다음을 사용해야 합니다.
+  </p>
+
+1. 그러면 계정에 로그인하고 액세스를 승인해야 하는 브라우저 페이지가 열립니다.
+2. "이 창을 닫을 수 있습니다"라는 메시지가 표시되면 명령을 실행하세요 <code>smartthings edgelogcat</code>
+   <p>
+   .
+   </p>
+3. 허브의 IP 주소를 입력하라는 메시지가 표시됩니다. IP 주소는 <a href="http://ide.smartthings.com/" target="_blank" rel="noopener noreferrer">IDE</a><i>참고: 라우터의 설정 페이지에서도 확인할 수 있습니다. 제조업체마다 이 페이지에 접속하는 방법이 다르지만, 일반적으로 브라우저에 특정 로컬 IP 주소를 입력해야 합니다.</i>
+   <p>
+   \> 내 허브에서 확인할 수 있습니다.
+   </p>
+4. 해당 드라이버를 선택하세요
+
+
+
+
+
+
+
+게시한 드라이버 <b>나</b> 초대장에 포함된 드라이버를 설치하려면 아래 명령을 사용하고 메시지를 따르세요.
+
+</code>`<code>txt
+
+smartthings edgeinstall
+
+</code>``
+
+동일한 오류가 발생하면 DM을 통해 드라이버를 설치하려는 이메일 계정을 보내주세요.</div></details></div></div>
+
+<div class="notion-columns" style="grid-template-columns:12.50fr 87.50fr;"><div class="notion-col"></div><div class="notion-col">### <b><span class="notion-blue">“Samsung Members에서 삼성전자의 도움을 받아보세요.” </span></b>
+
+<div class="callout-box"><a href="https://r1.community.samsung.com/t5/smartthings/bd-p/kr-community-smartthings" target="_blank" rel="noopener noreferrer"><span class="notion-blue">삼성 멤버스 SmartThings 커뮤니티 바로가기 → </span></a></div>
+
+
+
+<h3><b><span class="notion-blue">“스마트싱스 갤러리의 SmartThings 유저들의 도움을 받아보세요.” </span></b></h3>
+
+<div class="callout-box"><img src="../../assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" /><a href="https://gall.dcinside.com/smartthings" target="_blank" rel="noopener noreferrer"><span class="notion-blue">스싱갤 Dcinside → </span></a></div>
+
+<div class="callout-box"><img src="../../assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" /><a href="https://www.facebook.com/groups/smartthingsgallery" target="_blank" rel="noopener noreferrer"><span class="notion-blue">스싱갤 Facebook → </span></a></div></div></div>
+
+<h3 color="gray">
+  다른 질문이 있으신가요?
+</h3>
+
+<div class="callout-box"><a href="../../docs/wizard/auto-lighting.html">어떤 허브를 사야 하나요? </a></div>
+
+<div class="callout-box"><a href="../../docs/getting-started/home-vs-smarthome.html">스마트홈을 시작하려면 어떻게 해야 하나요? → </a> <b> </b></div>
+
+<div class="callout-box"><a href="../../docs/wizard/auto-lighting.html">불 켜고 끄는 걸 자동으로 할 수 있다고 들었어요. 맞나요? </a></div>
+
+<div class="callout-box"><a href="../../docs/getting-started/home-vs-smarthome.html">스마트홈을 짓는 데에 전문가가 필요하나요? </a></div>
+
+<div class="callout-box"><a href="../../docs/wizard/index.html">아니요, 처음으로 돌아갈래요. → </a><b><span class="notion-blue-bg">  </span></b><b> </b></div>
+        </div>
+      </article>
+
+      
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab active">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

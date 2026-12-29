@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hub Core · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link active">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>IoT 용어 사전</span>
+        <span>/</span>
+        <strong>Hub Core</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">IoT 용어 사전</span>
+          <h1>Hub Core</h1>
+        </div>
+        <div class="article-body">
+          <h3 color="gray">
+Hub Core는 SmartThings Hub의 베이스 소프트웨어의 패키지이다. SmartThings에서 허브가 반드시 해야 하는 일이 Hub Core 안에서 일어난다. 
+</h3>
+
+
+
+
+
+
+
+<h2>무엇이 SmartThings Hub인가요?</h2>
+
+<div class="callout-box"><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue">SmartThings Hub</span></a></div>
+
+
+
+
+
+
+
+<h2>Hub Core는 꼭 알아야 할까?</h2>
+
+<h3 color="gray">
+SmartThings Hub를 쓸 때 Hub Core를 몰라도 어려움이 하나도 없다. 
+</h3>
+
+<h3 color="gray">
+SmartThings는 유저 친화적인 플랫폼이다. 따라서 Hub Core를 몰라도 100%의 완벽한 스마트홈을 지을 수 있다. 그럼에도 Hub Core를 알면 좋은 점이 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>Hub Core를 알면 좋은 점</h2>
+
+<h3 color="gray">
+Hub Core를 알면 SmartThings Hub가 하는 핵심적인 일을 캐치할 수 있다.
+</h3>
+
+<h3 color="gray">
+SmartThings Hub는 여러 IoT 디바이스를 한 곳으로 모으는 디바이스로 끝나지 않는다. SmartThings Hub는 여러 프로토콜을 알아들으며, 스마트홈 자동화를 돌리는 중요한 일을 한다. 
+</h3>
+
+<h3 color="gray">
+SmartThings Hub가 이러한 일을 하는 베이스가 되는 소프트웨어가 Hub Core이다.
+</h3>
+
+<h3 color="gray">
+따라서 Hub Core가 어떻게 짜여져 있는 지 알면 SmartThings Hub가 실제로 어떤 일을 하는지를 깊이 있게 알 수 있다.
+</h3>
+
+<h3 color="gray">
+뿐만 아니라 Hub Core를 배우면서 SmartThings Hub를 테크니컬하게 알아봄과 함께 SmartThings에 쓰이는 여러 IoT 기술도 깊이 있게 알 수 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>Hub Core의 짜임새</h2>
+
+<h3 color="gray">
+Hub Core의 구조는 아래의 그림과 같다. 
+</h3>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/hub/smartthings-hub-core-2025.svg" alt="Hub Core의 구조이다. 진한 파란색으로 칠해져 있는 위 쪽의 애플리케이션 레이어는 Hub Core이다. 연한 파란색으로 칠해져 있는 아래 " loading="lazy" /><figcaption>Hub Core의 구조이다. 진한 파란색으로 칠해져 있는 위 쪽의 애플리케이션 레이어는 Hub Core이다. 연한 파란색으로 칠해져 있는 아래 쪽의 네트워크 레이어에는 SmartThings Hub가 알아 듣는 여러 IoT 프로토콜이 있다.</figcaption></figure>
+
+<h3 color="gray">
+Hub Core는 애플리케이션 레이어와 네트워크 레이어로 나누어 진다.
+</h3>
+
+<h3 color="gray">
+애플리케이션 레이어는 SmartThings Hub의 오퍼레이팅 소프트웨어로, 자동화 디바이스 컨트롤, IoT 프로토콜을 처리, SmartThings 클라우드와 동기화하는 일을 한다. 이 레이어에서 허브는 Matter, Zigbee, Z-Wave, LAN 기반의 기기를 인식하고 제어할 수 있으며, 상태 정보를 유지한다.
+</h3>
+
+<h3 color="gray">
+<b>네트워크 레이어는 </b>다양한 IoT 프로토콜을 처리하는 역할을 하며, Protocol Handler를 통해 여러 프로토콜의 데이터를 SmartThings에서 사용할 수 있는 표준 포맷으로 변환한다. 이 레이어는 단순한 데이터 전달이 아니라, 허브가 직접 프로토콜을 해석하고 이벤트를 생성하여 스마트홈 자동화를 실행할 수 있도록 하는 기능을 포함한다.
+</h3>
+
+<h2>SmartThings Edge</h2>
+
+<div class="callout-box"><a href="../../docs/glossary/smartthings-edge.html"><span class="notion-blue">SmartThings Edge</span></a></div>
+
+
+
+<h2>Matter Controller</h2>
+
+<h3 color="gray">
+Matter Controller는 SmartThings Hub의 프로토콜의 애플리케이션인 Matter의 디바이스 컨트롤 소프트웨어이다.
+</h3>
+
+<h3 color="gray">
+Matter는 여러 프로토콜이 하나의 표준으로 돌아가게 하는 애플리케이션이다. Matter에는 여러 프로토콜의 디바이스를 컨트롤하는 Matter Controller라는 계층이 있다. 
+</h3>
+
+<h3 color="gray">
+SmartThings Hub는 Matter Controller가 되어 Matter over Thread, Matter over Wi-Fi, Bridged device의 Zigbee를 알아 듣는다.
+</h3>
+
+
+
+<h2>Protocol handler</h2>
+
+<h3 color="gray">
+Protocol Handler는 SmartThings Hub의 프로토콜 소프트웨어이다. 
+</h3>
+
+<h3 color="gray">
+Protocol handler는 SmartThings Hub가 여러 IoT 프로토콜을 알아들을 수 있게 한다. 그 것은 IoT 디바이스가 허브에게 보내는 데이터를 받아 허브가 알아들을 수 있게 바꾸어 SmartThings에서 쓸 수 있도록 허브에게 다시 보내주는 일을 하기 때문이다. 
+</h3>
+
+<h3 color="gray">
+더 디테일하게 알아보면, Protocol Handler은 허브는 수 많은 IoT 디바이스로부터 보내지는 서로 다른 프로토콜의 데이터를 하나의 방법으로 알아듣고 쓸 수 있게 하는 파서이다. Protocol Handler는 엔드 디바이스에서 발생한 이벤트나 상태의 데이터를 SmartThings의 Capability 포맷에 맞게 표준화하고, 새로운 이벤트를 만들어서 허브로 쏘는 일을 한다. 
+</h3>
+
+<h3 color="gray">
+SmartThings Hub는 Protocol Handler로 Zigbee, Z-Wave, LAN(HTTP)을 알아 듣는다.
+</h3>
+
+
+
+<h2>Dual RCP</h2>
+
+<h3 color="gray">
+Dual RCP는 통신 칩의 타입이다. 
+</h3>
+
+<h3 color="gray">
+2가지의 IoT 네트워크가 서로 간섭과 방해를 받지않고 통신하는 일을 한다. Dual RCP 덕분에 같은 2.4Ghz의 안에 있는 저전력 프로토콜인 <a href="../../docs/glossary/zigbee.html"><span class="notion-blue-bg">Zigbee</span></a>와 Thread 네트워크의 라디오가 서로의 네트워크를 막지 않고 네트워크를 똑바로 쏠 수 있다.
+</h3>
+
+
+
+
+
+
+
+SmartThings의 기본적인 Architecture는 다음과 같습니다. 여러 Device는 SmartThings Cloud와 다양한 방식으로 연결을 하는데 크게 Hub Connected, Directly Connected, Cloud Connected의 방법을 통해서 연결하고 있습니다. Directly Connected의 경우 OCF/MQTT 프로토콜을 사용해서 SmartThings Cloud에 직접 연결하는데 일반적으로 가전과 같은 Device에 해당됩니다. Cloud-connected의 경우는 SmartThings Cloud가 아니라 파트너 Cloud에만 오로지 연결되어 있어서 Third-party Cloud와 SmartThings Cloud간의 커넥터를 만들어서 연결하고 있습니다. 일반적으로 Samsung에서 지원해주는 기기가 아닌 Hue사의 기기나 Partnership을 맺어서 진행하는 여러 기기와 연결하고 있습니다. 마지막으로 Hub-connected의 경우 저전력으로 동작하는 센서와 같은 기기들을 대상으로 Hub를 바탕으로 연결시켜주는 방식입니다.<br />해당 SmartThings의 Hub로 Hub말고도 TV나 냉장고가 그 역할을 대신 할 수 있습니다. 이러한 허브의 기본 SW와 기능에 대해서 SmartThings Hub core에 대해서 알아보겠습니다.
+
+Hub core의 구조는 다음과 같습니다. 기본적으로 장치 연결 및 통신은 Zigbee, Z-wave, Matter(IoT 표준이지만 통신 protocol은 아님)를 활용하여 스마트 홈 여러 장치들을 통합하고 있습니다.
+
+IoT Protocol
+
+다양한 IoT Protocol에 대한 설명입니다. 기존 Wi-Fi의 경우에는 여러 Device를 인터넷에 연결하기 위한 무선 통신 기술입니다. 802.11 표준을 기반으로 2.4GHz, 5GHz의 주파수 대역을 사용합니다. 넓은 전송 대역폭과 전송률로 비디오도 고속 데이터 전송이 가능하고 여러 Contents를 빠른 속도 안에 전송할 수 있지만 그만큼 전력 소모가 크기 때문에 배터리 기기에는 부적합하고 IoT를 위한 저전력 Protocol 용도로는 사용하기 부적합하다는 의견이 있습니다.<br />Wi-Fi는 결국 directed connected device들의 연결 방식에 주로 사용되고 현재는 BLE만 사용하는 device는 거의 없습니다(Hub에서도 동일). 주로 Hub에서는 Zigbee, Z-wave, Thread를 사용하는데<br />Z-wave의 경우 주파수가 가역이라 지역별로 다 달라서 확장이 안되는 문제가 많아 현재는 Zigbee와 Matter라는 protocol이 들어오면서 Thread를 지원하는 추세입니다.<br />Zigbee는 디바이스가 FFD (Full Function Device), RFD(Reduced Function Device)로 나뉘고 크게 PAN Coordinator, Router, End Device 3가지를 바탕으로 구성됩니다. Coordinator는 네트워크를 형성하고 다른 네트워크들과 연결하며 주소 관리, 네트워크 정보를 저장합니다. Router는 다른 디바이스로부터의 데이터 전달을 담당하고 Coordinator 및 다른 Router와 연결을 담당합니다. End Device의 경우 단말 장치로 하나의 부모 node만을 연결하고 있고 따로 data 전달은 하지 않습니다. 각각의 요소들은 Star, Tree, Mesh 형태로 Network Topology 형태를 만들 수 있고 이러한 특징으로 인해 초저전력으로 긴 배터리 수명을 가지고 있고 작고 간단한 protocol stack을 사용할 수 있다는 장점이 있습니다. Matter를 활용한 Thread의 경우 IPv6를 사용하기 위해 6LoWPAN을 사용하는데 IPv6를 사용함으로써 Zigbee나 Z-wave처럼 별도의 게이트웨이 장치 필요 없이 진행할 수 있습니다.
+
+SmartThings Edge<br />다음은 SmartThings Edge에 관한 내용입니다. SmartThings Edge는 SmartThings 플랫폼의 로컬 자동화 및 장치 제어를 강화하기 위한 Framework입니다. Health check cost를 줄이면서 Cloud에 대한 의존도를 줄일 수 있습니다. 실제로 Local Hub에서 장치 제어가 진행되면서 인터넷 연결이 없더라도 기본적인 스마트 홈 기능이 유지되고 반응 속도가 빨라지고, 더 높은 신뢰성을 제공합니다. 그리고 보안 또한 로컬에서 데이터 처리를 함으로써 사용자 데이터의 보안이 강화되고 Cloud로 전송되는 데이터의 양을 줄여 보안 리스크를 감소시킨다는 장점도 존재합니다. SmartThings Edge를 통해 더 빠르고 신뢰성 있는 스마트 홈 경험을 제공할 수 있고 기존의 SmartThings Hub Core를 바탕으로 허브의 기본 운영 SW와 기능도 동시에 수행하면서 SmartThing 플랫폼의 유연성과 성능을 향상시켜 효율적이고 안전한 Smart Home 환경을 구축하고 있습니다.
+
+SmartThings 자동화 기능 분석<br />SmartThings 자동화 루틴은 내 기기가 다양한 상황(조건)에서 자동 실행(동작)하게 만드는 것으로 조건과 동작으로 구성됩니다. 조건은 AND, OR 연산과 같이 선택이 가능하고, 선택한 조건이 충족 즉, 트리거가 발생되면 동작이 실행됩니다. 조건 내 선행 조건은 해당 루틴의 트리거 전 상태 조건입니다. 조건은 기본적으로 시간, 기기 상태, 멤버 위치, 장소 상태, 날씨, 보안 모드가 예시고 동작은 기기 제어하기, 누군가에게 알려주기, 장소의 상태 변경하기, 모드 실행하기, 보안 모드 변경하기 등이 있습니다.
+
+루틴 자동화 기능을 생성하는 경우 크게 두가지로 접근할 수 있습니다. 직접 설정하는 방식과 추천된 루틴을 선택하여 만드는 추천 방식으로 나누어집니다. 직접 설정하는 경우 조건과 동작을 설정하여 루틴을 만들 수 있는데 조건이 2개 이상인 경우, AND와 OR조건을 선택할 수 있으며, 조건이 충족되면 동작이 실행됩니다.<br />조건 항목의 경우, 시간(설정 시간에 동작), 기기 선택(연결된 기기 상태에 따른 동작), 멤버 위치(장소 기준의 멤버 위치 상태에 따라 동작), 장소 상태(장소의 상태에 따른 동작), 날씨(장소 위치의 날씨에 따른 동작), 보안 모드(연결된 보안 기기의 상태에 따른 동작) 등 여러가지가 존재합니다. 또 동작의 경우, 해당 조건이 충족하면 실행 되는 동작을 설정할 수 있는데 동작할 기기가 없으면 비활성 할 수 있고 다수의 동작을 선택할 수 도 있습니다. 기기의 동작에는 해당 기기를 제어할 수 있는 여러 동작이 있고 이를 선택하여 루틴 자동화 기능을 생성하게 됩니다. 그 외에도 기기를 제어하는 것뿐만 아니라 동일한 장소, 계정의 멤버나 스피커 재생을 통해 특정 인원에게 알려줄 수 있고 장소의 상태를 변경, 모드 실행, 보안 모드 변경 등의 동작도 수행할 수 있습니다.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+하나씩 알아보시죠!<br /><br />Wi-Fi : 인터넷 연결을 사용하며, 많은 분들이 이미 알고 있는 프로토콜입니다. 전력을 많이 쓰는데다가 크기가 무거운 데이터를 다이렉트로 옮기기 좋은 복잡한 데이터 교환 방식을 가지고 있는데요, 이러한 특징은 IoT기기와 상성이 안좋습니다. 왜냐하면 Wi-Fi의 특성상 전력을 많이 쓰게 되는데요, 스마트홈에서는 전력을 조금 쓰고 작은 데이터를 빠르게 여러번 짧고간단하게 옮겨야 좋기 때문이에요. 그래서 스마트홈에서 쓰기에 부적합한 통신방식으로 여겨집니다. 공적인 인터넷과 사적인 집이 분리되지 않았다는 점에서 보안에도 우려를 가지는 분들도 있을 수 있습니다.<br /><br />Zigbee: 자체적인 무선 네트워크 프로토콜입니다. 초저전력으로 돌아가면서도 데이터를 쉽고 간단하게 분산해서 보내는 데이터 교환 방식을 가지고 있는데요, IoT기기와 상성이 좋습니다. 왜냐하면 스마트홈을 빠르고 안정적으로 운영할 수 있기 때문이에요. 특히 배터리 디바이스에 쓰기 좋습니다. 배터리를 써야하는 디바이스에서 몇년동안 쓸 수 있어서 저전력을 달성할 수 있습니다. 그리고 메시 네트워크를 알아서 짠다는 특징이 있는데다가 65000가닥의 네트워크를 펼칠수 있습니다, 데이터 전송을 한번 보낼 때 분산해서 전달하는 빈도도 높아서 신뢰성이 굉장히 높은 프로토콜입니다. 이것을 홉스(hops)라고 하는데요, 256번을 시도합니다. IoT에 쓰이는 네트워크 가운데 가장 많은 수입니다. 인터넷을 요구하지도 않아서 보안에도 유리합니다.<br /><br />Z-Wave : 자체적인 무선 네트워크의 프로토콜입니다. 초저전력으로 돌아가면서도 데이터를 분산해서 보낸다는 점에서 Zigbee와 비슷하기도 합니다. IoT 기기와 상성이 좋지만 제약이 많아서 한국에서는 쓰기 어렵습니다. 먼저 주파수가 지역마다 다릅니다. 나라마다 다른 주파수를 할당하고 있는 가역성으로 인해 유럽과 미국과 한국의 네트워크가 서로 달라서 연결이 안됩니다. 여러 지역의 Z-Wave 주파수를 서포트하는 모듈도 나오지만 수가 많지 않으며, 전파법을 어기게 됩니다. 그리고 통신모듈을 만드는 회사가 1곳밖에 없어요. 따라서 디바이스 자체가 비싸지는 결과를 만들어냈습니다. 그런데 동떨어진 주파수의 대역때문에 주목을 받기도 했습니다. 2.5Ghz 대역이라는 유명한 무선 프로토콜의 주파수 대역에 너무 많은 네트워크가 혼재되어있어 이들은 서로의 채널 간섭을 일으키기도 하는데 비해 Z-Wave는 동떨어져있기 때문이에요. 그런데 채널간섭은 채널튜닝이라는 방법으로 2.5Ghz 대역에서 주파수의 채널의 번호를 고정함으로써 극복할 수 있어 뚜렷하게 좋은 것은 아닙니다. 한편 인터넷을 요구하지 않아서 보안에 유리합니다.<br /><br />Galaxy Find Network : 여러 무선통신 프로토콜을 아우르는 애플리케이션입니다. 초저전력으로 돌아가면서도 가까이 있는 Galaxy Find Network 디바이스끼리 알아서 네트워크를 짜서 디바이스의 상태와 위치 데이터를 주고 받는 특징이 있어서 디바이스의 위치를 찾아주는데에 쓰입니다. SmartThings Find와 삼성 파인드에서 잃어버린 물건을 찾을 때 쓰이는데요, 들어오고 나갈 때 알림받기와 자체적인 데이터 교환 방식으로 스마트 버튼의 신호를 보낼 수 있어 스마트홈의 자동화도 가능합니다.<br /><br />Thread : 네트워크 레이어의 프로토콜입니다. 인터넷 중에서도 IPv6기반으로 IoT에 맞는 프로토콜을 구현하는것을 목표로 해서 친숙하게 다가갈 수 있지만 파편화가 심하고 안정성이 낮습니다. 이것은 스레드가 처음 탄생한 배경부터 시작해서 여러 회사에 걸친 길었던 파편화의 역사가 있는 데다가 스레드가 네트워크의 파편화를 허용했기 때문입니다. (스레드그룹은 정확히 독자적인 표준을 하나 만들어서 누구나 쓸 수 있도록 하는게 아니라, 표준 안에 있는 네트워크 계층에서도 데이터링크라는 일부의 커널의 영역에 기술적으로 집중하기 때문입니다. 따라서 스레드를 네트워크라고 직접 부르는것은 기술적으로 다소 애매할 수도 있습니다.) 이러한 특징으로 네트워크의 자체 표준이 없어지자, Thread의 클러스터를 정의하는 여러 표준이 난립하게 되었고, 같은 Thread인데도 네트워크가 서로 안통하게 되었습니다. 또한 스레드는 인터넷 네트워크와 통신하기 위해서 6LOWPAN이라는 기술을 씁니다. 그런데 6LOWPAN의 전력절감모드의 여러 기술이 IoT에서 디바이스의 퍼포먼스를 매우 떨어뜨립니다. 이렇게 여러 한계가 있지만 Matter가 나오면서 주목을 받기도 합니다.<br /><br />Matter : 위의 Thread에서 언급했던 클러스터를 정의하는 애플리케이션입니다. (CSA는 매터를 프로토콜이라고 주장하지만 어디까지나 애플리케이션 레이어에서 돌아가며, 네트워크의 데이터 교환 방식을 정의하지 않기 때문에 네트워크 프로토콜이 아니며, 애플리케이션 레이어의 표준인 클러스터 아키텍처의 애플리케이션라고 말하는 것이 더 정확합니다.) 쓰기에 쉽지만 저전력이라고 보기에는 애매하며 안정성이 낮으며 스마트폰 OS 메이커에게 놀아나며 개방성이 제한되고 있습니다. 매터는 처음 들었을때 매력적인 장점을 가지고 있습니다. QR코드만 찍으면 쉽게 붙여서 쓸 수 있는 것을 추구합니다. 인터넷을 요구하지도 않습니다. 서로 다른 프로토콜의 네트워크랑 메시 네트워크를 만듭니다. 그래서 처음에는 큰 주목을 받았는데요, 막상 나오니 너무 불안정한 시스템이어서 어떻게 상용프로그램으로 냈는지 의아할 정도입니다. 매터가 나쁜 퍼포먼스를 보이는 원인은 매터가 무겁기 때문입니다. 많은 IoT제품은 저전력 마이크로컨트롤러로 자원을 덜 쓰고 효율적이게 돌아가는데요, 매터 소프트웨어는 비교적 무거운 편이며, 많은 IoT 기기에서 적용이 어려워요. 매터는 광범위한 기능을 포함하고 있어 상대적으로 높은 연산 리소스를 요구합니다. 그런데 ESP32 같은 저사양 칩에서도 실행할 수 있어서 모든 loT 기기에서 불가능한 것은 아닙니다. 거기에 무선 AP인 Wi-Fi 공유기를 연산기계로 사용하게 만들어 부하를 줌으로서 인터넷과 IoT 네트워크의 품질이 분리되지 못하게 만들었습니다. 따라서 한쪽이 불안정하면 다른쪽이 영향을 받게 되었습니다. Thread의 문제점도 그대로 가지고 있어 안정성이 떨어집니다. 그런데 거기에 멀티어드민과 같이 매터 자체의 문제도 있습니다. 게다가, 매터는 스마트폰 OS마다 스레드 크리덴셜 저장 방식이 달라 파편화 문제가 발생하는데요. 예를 들어, 안드로이드 기기와 ios기기는 스레드 크리덴셜을 각각 자체적으로 저장하며, 특정 OS에서 설정한 매터 기기를 다른 OS에서 가져와 사용하려면 다시 설정해야 하고 연결이 안되요. 그런데 더 큰 문제는 스마트폰 OS 메이커의 정책입니다. 애플은 아이클라우드에 강제로 페어링 정보를 등록하지 않으면 스마트싱스로 스마트싱스 허브에 Matter 제품의 페어링을 막아버리는 정책을 만들었습니다. Matter는 기본적으로 무선AP인 Wi-Fi 공유기의 서브넷 네트워크와 스레드 네트워크 안에서만 돌아가야 하는데 사용자의 스마트홈 정보가 애플의 서버에 강제로 남게 되었어요. 인터넷이 필요없는 네트워크의 보안 관리 시스템을 클라우드에 의존하도록 강요당하는 것으로 인터넷에 연결되지 않는다는 장점을 없앨 뿐만 아니라 스마트홈 유저가 마음대로 자신의 개인정보 데이터를 관리하고 통제할 수 없게 되었어요. CSA는 여기에 대해 아무 말도 못하고 있습니다. 결국 자유롭게 연결하는 네트워크를 만들려던 매터가 특정 기업의 정책에 의해 제한되고 있어 범용으로 쓰이기는 어렵습니다.
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/glossary/map-view.html"><span class="muted small">← 이전 문서</span><strong>Map View</strong></a><a class="pager-card pager-next" href="../../docs/glossary/zigbee.html"><span class="muted small">다음 문서 →</span><strong>Zigbee</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

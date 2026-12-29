@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zigbee · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link active">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>IoT 용어 사전</span>
+        <span>/</span>
+        <strong>Zigbee</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">IoT 용어 사전</span>
+          <h1>Zigbee</h1>
+        </div>
+        <div class="article-body">
+          <p>
+Zigbee는 디바이스가 FFD (Full Function Device), RFD(Reduced Function Device)로 나뉘고 크게 PAN Coordinator, Router, End Device 3가지를 바탕으로 구성됩니다. Coordinator는 네트워크를 형성하고 다른 네트워크들과 연결하며 주소 관리, 네트워크 정보를 저장합니다. Router는 다른 디바이스로부터의 데이터 전달을 담당하고 Coordinator 및 다른 Router와 연결을 담당합니다. End Device의 경우 단말 장치로 하나의 부모 node만을 연결하고 있고 따로 data 전달은 하지 않습니다. 각각의 요소들은 Star, Tree, Mesh 형태로 Network Topology 형태를 만들 수 있고 이러한 특징으로 인해 초저전력으로 긴 배터리 수명을 가지고 있고 작고 간단한 protocol stack을 사용할 수 있다는 장점이 있습니다. 
+</p>
+
+
+
+
+
+Zigbee: 자체적인 무선 네트워크 프로토콜입니다. 초저전력으로 돌아가면서도 데이터를 쉽고 간단하게 분산해서 보내는 데이터 교환 방식을 가지고 있는데요, IoT기기와 상성이 좋습니다. 왜냐하면 스마트홈을 빠르고 안정적으로 운영할 수 있기 때문이에요. 특히 배터리 디바이스에 쓰기 좋습니다. 배터리를 써야하는 디바이스에서 몇년동안 쓸 수 있어서 저전력을 달성할 수 있습니다. 그리고 메시 네트워크를 알아서 짠다는 특징이 있는데다가 65000가닥의 네트워크를 펼칠수 있습니다, 데이터 전송을 한번 보낼 때 분산해서 전달하는 빈도도 높아서 신뢰성이 굉장히 높은 프로토콜입니다. 이것을 홉스(hops)라고 하는데요, 256번을 시도합니다. IoT에 쓰이는 네트워크 가운데 가장 많은 수입니다. 인터넷을 요구하지도 않아서 보안에도 유리합니다.<br />
+
+<h2><b>Zigbee 네트워크의 생김새</b></h2>
+
+토폴로지는 네트워크의 생김새를 뜻한다.
+
+<h3><b>1️⃣ 스타 네트워크 (Star Network)</b></h3>
+
+스타 네트워크는 <b>허브(중앙 노드)가 모든 디바이스와 직접 연결되는 형태</b>다.
+
+<ul>
+<li><b>허브가 네트워크의 중심이 되며, 모든 신호는 허브를 거쳐야 한다.</b></li>
+<li><b>디바이스 간 직접 통신이 불가능하며, 허브가 중개 역할을 한다.</b></li>
+<li><b>Zigbee, Thread, Wi-Fi 기기들은 기본적으로 스타 네트워크를 따른다.</b></li>
+<li><b>허브와 거리가 먼 디바이스는 신호가 약해질 수 있으므로, 중계기(리피터)가 필요할 수 있다.</b></li>
+</ul>
+
+✅ <b>특징:</b>
+
+✔ 네트워크 구조가 단순하고 관리가 쉬움
+
+✔ 허브가 단일 장애점(Single Point of Failure) → 허브가 꺼지면 네트워크 전체가 마비됨
+
+✔ Wi-Fi 기반 IoT 기기는 대부분 이 구조를 따름
+
+<h3><b>2️⃣ 메시 네트워크 (Mesh Network)</b></h3>
+
+메시 네트워크는 <b>디바이스들이 서로 신호를 주고받으며 네트워크를 형성하는 구조</b>다.
+
+<ul>
+<li><b>허브가 중심 역할을 하지만, 디바이스끼리도 직접 통신이 가능하다.</b></li>
+<li><b>라우터 역할을 하는 디바이스가 있으면 신호를 중계하며 네트워크 범위를 확장할 수 있다.</b></li>
+<li><b>Zigbee와 Z-Wave는 대표적인 메시 네트워크 프로토콜이다.</b></li>
+<li><b>허브와 거리가 멀어도, 중간에 있는 기기를 통해 신호가 전달되므로 연결이 더 안정적이다.</b></li>
+</ul>
+
+✅ <b>특징:</b>
+
+✔ 네트워크 확장성이 뛰어나고, 신호가 도달하기 어려운 곳도 연결 가능
+
+✔ 네트워크 내의 일부 노드가 꺼져도 대체 경로를 찾아서 연결 유지
+
+✔ 신호를 여러 번 전달(Hop)하면 반응 속도가 느려질 수도 있음
+
+<h3><b>3️⃣ 트리 네트워크 (Tree Network)</b></h3>
+
+트리 네트워크는 <b>스타 네트워크와 메시 네트워크의 중간 형태</b>다.
+
+<ul>
+<li><b>허브가 여러 개의 라우터(중간 노드)를 거쳐 엔드 디바이스에 신호를 전달한다.</b></li>
+<li><b>네트워크가 계층 구조를 가지며, 한 개의 메인 허브가 여러 서브 허브(라우터)를 관리할 수 있다.</b></li>
+<li><b>Zigbee와 Z-Wave에서는 허브가 직접 모든 디바이스를 관리하기 어려운 경우, 트리 구조를 형성할 수 있다.</b></li>
+</ul>
+
+✅ <b>특징:</b>
+
+✔ 메시 네트워크보다 관리가 용이하고, 스타 네트워크보다 확장성이 뛰어남
+
+✔ 특정 노드가 장애가 발생하면 연결이 끊어질 수 있음
+
+✔ 대규모 네트워크에서 자주 사용됨
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/glossary/hub-core.html"><span class="muted small">← 이전 문서</span><strong>Hub Core</strong></a><a class="pager-card pager-next" href="../../docs/glossary/z-wave.html"><span class="muted small">다음 문서 →</span><strong>Z-Wave</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

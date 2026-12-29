@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>스마트싱스 갤러리 가이드북</title>
+  <meta name="description" content="SmartThings 유저들과 함께 완전히 자동화된 나만의 스마트홈을 지어 보세요. 스마트홈 입문, 사용법, 최적화 기법, IoT 용어 사전을 한곳에 정리한 가이드북입니다." />
+  <link rel="icon" href="assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-root="">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="index.html" class="brand">
+        <img src="assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="가이드북 목차">
+      <a href="index.html" class="nav-link active">홈으로</a>
+      <div class="nav-group">
+        <p class="nav-title">시작하기</p>
+        <a href="docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+        <a href="docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+        <a href="docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+        <a href="docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+        <a href="docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+        <a href="docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+        <a href="docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+        <a href="docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+      </div>
+      <div class="nav-group">
+        <p class="nav-title">SmartThings 사용법</p>
+        <a href="docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+        <a href="docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+        <a href="docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+        <a href="docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+        <a href="docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+        <a href="docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+        <a href="docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+      </div>
+      <div class="nav-group">
+        <p class="nav-title">최적화 기법</p>
+        <a href="docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+        <a href="docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+        <a href="docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+        <a href="docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+        <a href="docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+      </div>
+      <div class="nav-group">
+        <p class="nav-title">IoT 용어 사전</p>
+        <a href="docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+        <a href="docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+        <a href="docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+        <a href="docs/glossary/matter.html" class="nav-link">Matter</a>
+        <a href="docs/glossary/thread.html" class="nav-link">Thread</a>
+        <a href="docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+      </div>
+      <div class="nav-group">
+        <p class="nav-title">디바이스 &amp; 지원</p>
+        <a href="docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+        <a href="docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+        <a href="docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+        <a href="docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+        <a href="docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+      </div>
+    </aside>
+
+    <main class="content">
+      <a href="docs/changelog/2025-07-12.html" class="notice-bar">
+        <span class="badge">NOTICE</span>
+        <span>패치노트 - 2025. 07. 12 →</span>
+      </a>
+
+      <section id="hero" class="doc-section hero-card">
+        <img src="assets/images/home/hero-banner.png" alt="스마트싱스 갤러리 메인 배너" class="hero-banner" />
+        <div class="hero-body">
+          <h1>Do the <span class="accent-text">스마트싱스 갤러리</span></h1>
+          <p class="lead">
+            <span class="font-name">SmartThings</span> 유저들과 함께 완전히 자동화된 나만의 스마트홈을 지어 보세요.
+          </p>
+          <div class="link-grid">
+            <a class="card-link" href="https://gall.dcinside.com/smartthings" target="_blank" rel="noopener noreferrer">
+              <img src="assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" />
+              스싱갤 Dcinside →
+            </a>
+            <a class="card-link" href="https://www.facebook.com/groups/smartthingsgallery" target="_blank" rel="noopener noreferrer">
+              <img src="assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" />
+              스싱갤 Facebook →
+            </a>
+            <div class="card-link current">
+              ✔️ 스싱갤 가이드북 (Web)
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="wizard" class="doc-section callout-box blue-card">
+        <div class="feature-split">
+          <div class="feature-media">
+            <img src="assets/images/home/quick-start.png" alt="빠른 시작 마법사" />
+          </div>
+          <div>
+            <h2>빠른 시작 마법사</h2>
+            <p class="muted">
+              <a href="docs/glossary/smartthings.html" class="accent-text"><strong class="font-name">SmartThings</strong></a>를 처음 쓰는 사람은 처음 시작을 누르세요.
+            </p>
+            <div class="btn-row">
+              <a href="docs/wizard/index.html" class="btn btn-primary">처음 시작 →</a>
+              <a href="#sitemap" class="btn btn-secondary">기존 유저 →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="intro-guide" class="doc-section">
+        <div class="feature-split reverse">
+          <div class="feature-media">
+            <img src="assets/images/home/smart-house.png" alt="스마트홈 일러스트" />
+          </div>
+          <div>
+            <h2>스마트홈은 더 이상 미래의 집이 아닙니다. <a href="docs/glossary/smartthings.html" class="notion-blue-bg font-name" style="text-decoration:none;">SmartThings</a>로 지금 시작하세요.</h2>
+            <p class="muted">
+              사람이 다가오면 불켜지고, 날씨에 맞춰 습도와 온도가 조절되며, 패션을 추천합니다.
+              가족의 건강을 지키고, 식단을 짜며, 반려동물과 식물이 자라게 돕습니다.<br />
+              스마트홈에서는 집이 사람을 이해합니다. SmartThings로 누구나 쉽게 스마트홈을 지을 수 있습니다.
+            </p>
+            <div class="btn-row">
+              <a href="docs/getting-started/home-vs-smarthome.html" class="btn btn-primary">스마트홈 입문 가이드 →</a>
+              <a href="docs/how-to/install-smartthings.html" class="btn btn-secondary">SmartThings를 쓰는 법 →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="devices" class="doc-section callout-box blue-card">
+        <div class="feature-split">
+          <div class="feature-media">
+            <img src="assets/images/home/hub-connected-devices.svg" alt="허브 연결 IoT 디바이스" />
+          </div>
+          <div>
+            <h2>내 집에 맞는 IoT 디바이스를 찾기 <span class="tag">준비중</span></h2>
+            <p class="muted">
+              Works With SmartThings 제품, Edge driver로 붙는 제품, 프로토콜의 표준 클러스터로 붙는 제품의 리스트를 보세요.<br />
+              여러 스마트싱스 갤러리 유저의 리뷰와 Edge Driver도 찾을 수 있습니다.
+            </p>
+            <div class="btn-row">
+              <span class="btn btn-disabled">준비중입니다 →</span>
+              <a href="https://partners.smartthings.com/supported-devices" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Works with SmartThings 인증 →
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="automation" class="doc-section">
+        <div class="feature-split reverse">
+          <div class="feature-media">
+            <img src="assets/images/home/automation-hero.png" alt="자동화 예시 이미지" />
+          </div>
+          <div>
+            <h2>자동화에게 맡기고 일상을 즐기세요. <span class="tag">준비중</span></h2>
+            <p class="muted">
+              가만히 있어도 집이 모든 것을 끝내놓고 나를 기다립니다. 루틴으로 시간, 장소, 날씨에 따라 스스로 움직이는 집이 만들어집니다.<br />
+              자동 불에서 공기 조화까지 모든 디바이스를 연결하고 자동화를 완성하는 방법을 배울 수 있어요.
+            </p>
+            <div class="btn-row">
+              <span class="btn btn-disabled">준비중입니다 →</span>
+              <a href="docs/getting-started/automation-world.html" class="btn btn-secondary">자동화 세계 →</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="doc-section">
+        <h2>자주 묻는 질문</h2>
+        <details>
+          <summary>스마트싱스 갤러리가 무엇인가요?</summary>
+          <p>삼성의 IoT 플랫폼인 SmartThings에 대해 자유로운 이야기를 나누기 위한 커뮤니티입니다.</p>
+          <p>SmartThings 유저들은 이곳에서 다른 사람들의 스마트홈을 살펴보고, 아이디어와 지식을 얻으며 나만의 스마트홈을 지을 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>이 곳에는 어떤 정보가 있나요?</summary>
+          <p>IoT를 사랑하는 유저를 위한 정보가 있어요.<br />스마트홈의 개념 소개, SmartThings 사용 가이드, 디바이스 정보, 자동화 정보, 개발 정보, DIY 정보 등등 새로운 유저부터 하드코어 유저에게 모두 도움이 되는 정보를 읽어 보세요.</p>
+          <p><a href="docs/wizard/index.html">빠른 시작 마법사 →</a> 로 정보를 빠르게 찾아 보세요.</p>
+        </details>
+        <details>
+          <summary>IoT를 잘 모르는 뉴비인데 여기서 시작해도 될까요?</summary>
+          <p>네, 지금 바로 스마트싱스 갤러리에서 스마트홈 짓기를 시작하세요.</p>
+          <p><a href="docs/getting-started/home-vs-smarthome.html">스마트홈 입문 가이드 →</a>에서 IoT를 쉽게 알 수 있도록 도와드립니다.</p>
+        </details>
+        <details>
+          <summary>삼성전자의 공식 사이트인가요?</summary>
+          <p>아니요. 스마트싱스 갤러리는 SmartThings 유저가 만든 커뮤니티입니다.</p>
+          <p><a href="docs/resources/official-sites.html">SmartThings의 사이트 →</a>에서 삼성전자와 SmartThings의 공식 사이트와 채널을 찾을 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>SmartThings 유저들이 모인 커뮤니티가 있나요?</summary>
+          <p><a href="docs/resources/community-sites.html">스마트싱스 갤러리</a>는 Dcinside와 Facebook에 SmartThings 유저들이 모인 커뮤니티를 운영하고 있어요.</p>
+          <div class="btn-row">
+            <a href="https://gall.dcinside.com/smartthings" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <img src="assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" />스싱갤 Dcinside →
+            </a>
+            <a href="https://www.facebook.com/groups/smartthingsgallery" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <img src="assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" />스싱갤 Facebook →
+            </a>
+          </div>
+          <p><a href="docs/resources/official-sites.html">SmartThings의 사이트 →</a>에서 공식 커뮤니티도 찾아보세요.</p>
+        </details>
+        <details>
+          <summary>원래 스마트싱스 갤러리에 있던 공지사항은 어디 있나요?</summary>
+          <p>스마트싱스 갤러리 가이드북에서 원래 <a href="docs/resources/community-sites.html">스마트싱스 갤러리</a>에 있던 공지사항의 글을 볼 수 있습니다.</p>
+          <p>커뮤니티의 운영 가이드는 각 커뮤니티 서비스 제공자의 EULA를 확인하세요.</p>
+        </details>
+        <details>
+          <summary>관리자에게 문의하려면 어떻게 해야 하나요?</summary>
+          <p><a href="docs/resources/community-sites.html">스마트싱스 갤러리</a>에 문의 글을 써주세요.</p>
+        </details>
+        <details>
+          <summary>스마트싱스 갤러리 가이드북의 글 리스트는 어디서 볼 수 있나요?</summary>
+          <p>아래의 <a href="#sitemap">사이트맵</a>에서 볼 수 있어요.</p>
+        </details>
+        <details>
+          <summary>찾고 있는 질문이 여기에 없는데 어떻게 하죠?</summary>
+          <p><a href="docs/wizard/index.html">빠른 시작 마법사 →</a>에서 궁금한 것을 빠르게 찾아보세요.</p>
+        </details>
+      </section>
+
+      <section id="sitemap" class="doc-section">
+        <h2>
+          <a href="docs/wizard/index.html" class="accent-text" style="text-decoration:none;">전체 사이트맵</a>
+          <span class="tag">51개 문서</span>
+        </h2>
+        <div class="sitemap-grid">
+          <div class="sitemap-card">
+            <h3>스마트홈 입문 가이드 [시리즈]</h3>
+            <ul>
+              <li><a href="docs/getting-started/home-vs-smarthome.html">집 vs 스마트홈</a></li>
+              <li><a href="docs/getting-started/what-is-smarthome.html">무엇이 스마트홈일까?</a></li>
+              <li><a href="docs/getting-started/automation-world.html">자동화 세계</a></li>
+              <li><a href="docs/getting-started/what-is-automation.html">무엇이 자동화일까?</a></li>
+              <li><a href="docs/getting-started/what-is-hub.html">무엇이 허브일까?</a></li>
+              <li><a href="docs/getting-started/open-vs-closed-platform.html">오픈 플랫폼 vs 폐쇄형 플랫폼</a></li>
+              <li><a href="docs/getting-started/what-is-iot-protocol.html">무엇이 IoT 프로토콜일까?</a></li>
+              <li><a href="docs/getting-started/planning-your-smarthome.html">스마트홈을 지을 계획 세우기</a></li>
+            </ul>
+          </div>
+
+          <div class="sitemap-card">
+            <h3>SmartThings를 쓰는 법 [시리즈]</h3>
+            <ul>
+              <li><a href="docs/how-to/install-smartthings.html">SmartThings를 설치하는 법</a></li>
+              <li><a href="docs/how-to/create-map-view.html">Map View를 만드는 법</a></li>
+              <li><a href="docs/how-to/connect-hub.html">허브를 SmartThings에 붙이는 법</a></li>
+              <li><a href="docs/how-to/invite-members.html">멤버를 초대하고 권한 세팅하는 법</a></li>
+              <li><a href="docs/how-to/create-hub-group.html">허브 그룹 만들기</a></li>
+              <li><a href="docs/how-to/find-nearby-devices.html">주변 기기 찾기</a></li>
+              <li><a href="docs/how-to/galaxy-upcycle.html">Galaxy Upcycle</a></li>
+            </ul>
+          </div>
+
+          <div class="sitemap-card">
+            <h3>IoT에서 쓰이는 말</h3>
+            <ul>
+              <li><a href="docs/glossary/smartthings.html">SmartThings</a></li>
+              <li><a href="docs/glossary/smartthings-edge.html">SmartThings Edge</a></li>
+              <li><a href="docs/glossary/map-view.html">SmartThings Map View</a></li>
+              <li><a href="docs/glossary/hub-core.html">Hub Core</a></li>
+              <li><a href="docs/glossary/zigbee.html">Zigbee</a></li>
+              <li><a href="docs/glossary/z-wave.html">Z-Wave</a></li>
+              <li><a href="docs/glossary/wi-fi.html">Wi-Fi</a></li>
+              <li><a href="docs/glossary/hca-standard.html">HCA 표준</a></li>
+              <li><a href="docs/glossary/thread.html">Thread</a></li>
+              <li><a href="docs/glossary/galaxy-find-network.html">Galaxy Find Network</a></li>
+              <li><a href="docs/glossary/matter.html">Matter</a></li>
+              <li><a href="docs/glossary/community-terms.html">스마트싱스 갤러리에서 자주 쓰는 말</a></li>
+            </ul>
+          </div>
+
+          <div class="sitemap-card">
+            <h3>스마트홈 최적화 기법</h3>
+            <ul>
+              <li><a href="docs/optimization/cloud-vs-local.html">클라우드 vs 로컬</a></li>
+              <li><a href="docs/optimization/hub-placement.html">SmartThings Hub는 어디에 두면 좋을까?</a></li>
+              <li><a href="docs/optimization/replace-hub.html">허브를 교체하기</a></li>
+              <li><a href="docs/optimization/channel-tuning.html">허브의 채널 튜닝하기</a></li>
+              <li><a href="docs/optimization/download-floor-plan.html">내 집의 평면도를 다운로드 받는 법</a></li>
+            </ul>
+          </div>
+
+          <div class="sitemap-card">
+            <h3>IoT 디바이스 가이드</h3>
+            <ul>
+              <li><a href="docs/devices/smartthings-hub.html">SmartThings Hub</a></li>
+              <li><a href="docs/devices/smartthings-station.html">SmartThings Station</a></li>
+            </ul>
+          </div>
+
+          <div class="sitemap-card">
+            <h3>도움이 되는 사이트</h3>
+            <ul>
+              <li><a href="docs/resources/official-sites.html">SmartThings의 사이트</a></li>
+              <li><a href="docs/resources/community-sites.html">스마트싱스 갤러리의 사이트</a></li>
+              <li><a href="docs/resources/recommended-reading.html">읽어볼만한 글</a></li>
+              <li><a href="docs/changelog/2025-07-12.html">패치노트 - 2025. 07. 12</a></li>
+              <li><a href="https://cleanthings.github.io/" target="_blank" rel="noopener noreferrer">CleanThings</a></li>
+              <li><a href="https://smartthings-developers-user-translation.fandom.com/ko/wiki/Home" target="_blank" rel="noopener noreferrer">SmartThings Developers 유저 번역 위키</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div class="callout-box blue-card" style="margin-bottom: 14px;">
+          <strong>© 2025. 스마트싱스 갤러리. All rights reserved.</strong>
+        </div>
+        <p class="muted small">
+          SmartThings.Inc와 Samsung Electronics Co., Ltd.는 이 페이지의 모든 콘텐츠를 자유롭게 활용할 수 있습니다.
+        </p>
+      </footer>
+    </main>
+  </div>
+
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="index.html" class="oui-tab active">홈</a>
+    <a href="docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="js/search-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

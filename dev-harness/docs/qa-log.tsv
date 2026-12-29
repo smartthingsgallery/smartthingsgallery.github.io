@@ -1,0 +1,3 @@
+run_id	date	target	result	notes
+RUN-2026-12-28	2026-12-28	static-check	PASS	52 HTML files, 3130 local refs, 174 images, 0 errors, 0 warnings
+RUN-2026-12-28	2026-12-28	audit-images	PASS	83 files on disk, 83 referenced, 0 unused, 0 missing

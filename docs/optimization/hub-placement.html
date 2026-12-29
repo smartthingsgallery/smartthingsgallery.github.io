@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartThings Hub는 어디에 두면 좋을까? · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link active">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>스마트홈 최적화 기법</span>
+        <span>/</span>
+        <strong>SmartThings Hub는 어디에 두면 좋을까?</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">스마트홈 최적화 기법</span>
+          <h1>SmartThings Hub는 어디에 두면 좋을까?</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2025.03.29. 에 업데이트 됨)
+</p>
+
+
+
+<h3 color="gray">
+<a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a>의 자리에 따라서 스마트홈이 크게 달라지지는 않는다. 많은 집에서는 허브를 어디에나 두어도 되기 때문이다. 
+</h3>
+
+<h3 color="gray">
+그럼에도 허브의 자리를 고민하는 것은 스마트홈의 퍼포먼스 때문이다. 허브를 어디에 두는 지에 따라 스마트홈의 퍼포먼스가 꽤 크게 달라지기 때문이다..
+</h3>
+
+
+
+
+
+
+
+<h2><b>허브는 집의 가운데에 두는 것이 좋다</b></h2>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/image-3.png" alt="네트워크를 막는 걸림돌에는 담쟁이 덩쿨, 석고, 단열재, 합판, 흡음재, 유리 창, 나무 문, 콘크리트 벽, 대리석 판넬 등이 있다." loading="lazy" /><figcaption>네트워크를 막는 걸림돌에는 담쟁이 덩쿨, 석고, 단열재, 합판, 흡음재, 유리 창, 나무 문, 콘크리트 벽, 대리석 판넬 등이 있다.</figcaption></figure>
+
+
+
+<h3 color="gray">
+<a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a>가 <b>집의 가운데에 가까워질 수록</b> <b>네트워크를 막는 걸림돌이 줄어든다. 이 때 네트워크 신호가 깨끗이 보내질 수 있다.</b>
+</h3>
+
+<h3 color="gray">
+SmartThings 에서는 RSSI(Received Signal Strength Indicator)로 <a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a><b>가 IoT 디바이스로부터 받는 신호의 세기가 어느 레벨인지 숫자로 볼 수 있다. 값의 유닛은 dbm으로 값이 높을수록 신호가 세고 값이 낮아지면 신호가 약해진다.</b>
+</h3>
+
+
+
+
+
+
+
+<h2><b>허브는 IoT 디바이스와 가까운 곳에 두는 것이 좋다</b></h2>
+
+<h3 color="gray">
+<a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a>는 무선 프로토콜로 IoT 디바이스와 데이터를 주고 받는다. 이 때 <b>거리가 가까울 수록 더 깨끗하고 적은 힘으로 빠르게 커뮤니케이션을 할 수 있다</b>.
+</h3>
+
+<h3 color="gray">
+허브는 IoT 디바이스와 다이렉트로 데이터를 짧은 거리로 주고 받을 수도 있지만, 여러 IoT 디바이스의 도움을 받아서 데이터를 긴 거리로 주고 받을 수도 있다. 따라서 거리가 짧으면 짧아질 수록 커뮤니케이션의 스피드가 올라간다.  
+</h3>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/hub/smartthings-hub-hop.png" alt="그림에서 SmartThings Hub와 A 디바이스는 서로 멀리 떨어져 있어 데이터를 주고 받을 수 없다. 그런데, SmartThings Hub" loading="lazy" /><figcaption>그림에서 SmartThings Hub와 A 디바이스는 서로 멀리 떨어져 있어 데이터를 주고 받을 수 없다. 그런데, SmartThings Hub의 메시 네트워크가 A 디바이스에까지 닿아서 데이터를 주고받을 수 있게 되었다. 그 것은 B 디바이스와 C 디바이스가 가운데에서 SmartThings Hub의 네트워크를 리피팅하여 A 디바이스에게 가져다 주기 때문이다.</figcaption></figure>
+
+<h3 color="gray">
+Hop은 <b>허브에서 디바이스의 커뮤니케이션이 몇 단계를 거쳐 다다르는지를 나타내는 값</b>이다. 
+</h3>
+
+<h3 color="gray">
+<b>허브와 디바이스의 거리가 가까우면 커뮤니케이션을 1번만에 주고 받는다. Hop 값이 1일 때 스마트홈은 가장 빠르다. 그런데 허브와 디바이스의 거리가 멀면 사이에 있는 여러 디바이스를 거쳐서 커뮤니케이션을 주고 받아야 한다. Hops가 늘어날 수록 스마트홈은 느려진다.</b>
+</h3>
+
+<h3 color="gray">
+인터벌은 <b>허브와 디바이스 사이에 데이터를 주고받는 시간이다. 허브와 디바이스의 거리가 가까우면 인터벌이 짧아지고, 자동화가 빨라진다.</b>
+</h3>
+
+
+
+
+
+
+
+<h2><b>허브와 공유기의 거리는 너무 멀어지거나 가깝지 않아야 좋다</b></h2>
+
+<h3><span class="notion-gray">Wi-Fi 공유기와는 너무 멀지도, 가깝지도 않은 거리를 두는 것이 좋다. </span></h3>
+
+<h3><span class="notion-gray">Wi-Fi 공유기와는 너무 멀지도, 가깝지도 않은 거리를 두는 것이 좋다. 허브는 Wi-Fi 공유기와  너무 가까우면 채널 간섭이 일어날 수도 있다. 왜냐하면 Wi-Fi 공유기의 2.4GHz 주파수는, 허브의 IoT 프로토콜과 부딪히기 쉽기 때문이다. 허브에 </span><b><span class="notion-gray">채널 간섭이 일어나면 허브의 IoT 프로토콜의 세기가 떨어질 수 있다.</span></b><span class="notion-gray"> </span></h3>
+
+<h3><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a><span class="notion-gray">의 웰컴 세팅에는 인터넷이 쓰인다.</span></h3>
+
+<h3><span class="notion-gray">무선 페어링으로 허브를 붙일 때는 무선 AP인 Wi-Fi 공유기와 가까운 곳에 두는 것이 좋으며, 이더넷 케이블을 꼽을 수 있다면 보다 네트워크가 튼튼해진다. </span></h3>
+
+
+
+
+
+
+
+<h2><b>허브끼리는 서로 가까이 두지 않는 것이 좋다</b></h2>
+
+<h3 color="gray">
+<a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a>가 여럿 있는 케이스에서, 허브를 <b>서로 너무 가까운 위치에 두면 채널 간섭이 일어날 수도 있다</b>.  따라서 어느 정도의<b> 거리를 두고 자리를 잡아주는 것이 채널 간섭을 막는 데에 도움이 된다</b>.
+</h3>
+
+<h3 color="gray">
+허브 그룹으로 묶여 있는 허브는 채널 간섭이 없다. 허브 그룹으로 묶인 허브들은 하나의 네트워크 채널을 가지기 때문이다.
+</h3>
+
+
+
+
+
+
+
+<h2>이제 허브를 SmartThings에 붙여 보자</h2>
+
+<div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">허브를 SmartThings에 붙이는 법</span></a></div>
+
+
+
+
+
+
+
+<hr />
+
+<h3 color="gray">
+<span class="notion-gray"> </span> <span class="notion-gray">IoT 디바이스 가이드</span>
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><div class="callout-box"><a href="../../docs/how-to/create-map-view.html"><span class="notion-blue">Map View 만들기</span></a></div></div><div class="notion-col"><div class="callout-box">쓰는 중</div></div></div>
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/optimization/cloud-vs-local.html"><span class="muted small">← 이전 문서</span><strong>클라우드 vs 로컬</strong></a><a class="pager-card pager-next" href="../../docs/optimization/replace-hub.html"><span class="muted small">다음 문서 →</span><strong>허브 교체하기</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

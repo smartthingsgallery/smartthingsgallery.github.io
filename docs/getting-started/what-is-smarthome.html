@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>무엇이 스마트홈일까? · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link active">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>스마트홈 입문 가이드</span>
+        <span>/</span>
+        <strong>무엇이 스마트홈일까?</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">스마트홈 입문 가이드</span>
+          <h1>무엇이 스마트홈일까?</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2026.04.21. 에 업데이트 됨)
+</p>
+
+
+
+<h2><b>집에서의 하루를 떠올려 보자</b></h2>
+
+<h3><span class="notion-gray">사람은 하루에 수많은 일을 반복하며 살아간다.</span></h3>
+
+<h3 color="gray">
+아침에 알람이 울리면 손으로 불을 켠다. 날씨를 체크하고, 옷을 고르고, 지도 앱을 열어서 교통 시간을 검색한다.
+</h3>
+
+<h3 color="gray">
+집을 나설 때는 불을 껐는지, 에어컨을 껐는지, 가지고 나가야 하는 물건을 놓치지 않았는지 다시 체크한다. 그리고 가끔은, 집을 나섰는데도 다시 돌아간다.
+</h3>
+
+<h3 color="gray">
+집에 돌아오면 샤워하기 위해 난방을 켜고, 컴퓨터를 켜고, 냉장고에 먹을 것이 있는지 살피며 집을 ‘살 수 있는 상태’로 만든다.
+</h3>
+
+<h3 color="gray">
+스마트홈에서는 이러한 삶의 흐름이 완전히 바뀐다. 스마트홈에서는 내가 원하던 환경이 이미 준비되어 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>스마트홈의 뜻</h2>
+
+<h3><span class="notion-gray">스마트홈은 ‘집과 사람의 유기적인 상호작용’이다. </span></h3>
+
+<h3 color="gray">
+스마트홈은 사람이 손대지 않아도 스스로 움직이며, 사람과 상호작용한다. 스마트홈은 사람과의 상호작용으로 사람의 삶의 패턴과 취향과 환경을 배워서, 사람에게 집을 맞추어 주고,<b> </b>집을 <b>유연하게 움직인</b>다.
+</h3>
+
+<h3 color="gray">
+그 덕분에, 사람은 스마트홈에서 집을 직접 손으로 조작하는 대신, 집이 알아서 준비해주는 환경 속에서 살아가게 된다.
+</h3>
+
+
+
+
+
+
+
+<h2>집 vs 스마트홈</h2>
+
+
+
+<div class="callout-box"><a href="../../docs/getting-started/home-vs-smarthome.html"><span class="notion-blue">집 vs 스마트홈</span></a></div>
+
+<h3><span class="notion-gray">집의 삶과 스마트홈의 삶이 어떻게 다른지 알아볼 수 있는 가상의 시나리오는 다음과 같다.</span></h3>
+
+
+
+<div class="notion-table-wrap"><table class="notion-table">
+<colgroup>
+<col width="104" />
+<col color="blue_bg" />
+<col />
+</colgroup>
+<tr>
+<td>
+장면
+</td>
+<td>
+<b><span class="notion-blue">스마트홈</span></b>
+</td>
+<td>
+<b>일반 가정</b>
+</td>
+</tr>
+<tr>
+<td>
+잠에서 깰 때
+</td>
+<td>
+알람과 동시에 커튼이 열리고 불이 켜지며 오늘 하루를 브리핑함.
+</td>
+<td>
+알람 소리를 듣고 직접 전등을 켬.
+</td>
+</tr>
+<tr>
+<td>
+옷을 입을 때
+</td>
+<td>
+날씨에 따른 패션 아이템을 추천하고 대중교통이 언제 오는 지 미리 알림
+</td>
+<td>
+입을 옷을 직접 찾고 대중교통 시간을직접 찾아야 함.
+</td>
+</tr>
+<tr>
+<td>
+집을 나설 때
+</td>
+<td>
+집에 사람이 없으면 불과 에어컨/난방이 꺼지고 로봇청소기가 청소를 시작함
+</td>
+<td>
+집을 나서며 불과 에어컨/난방을 껐는지, 확인해야 함.
+</td>
+</tr>
+<tr>
+<td>
+집에 돌아갈 때
+</td>
+<td>
+집에 가까워지면 집 안 온도가 쾌적한 레벨로 조절됨. 
+</td>
+<td>
+집 상태를 모르고 반려동물을 케어할 방법이 없음.
+</td>
+</tr>
+<tr>
+<td>
+집에 들어올 때
+</td>
+<td>
+물이 데워지고 불이 켜지고 블라인드를 내리고 PC/모니터가 on이 되거나 좋아하는 TV프로를 켬
+</td>
+<td>
+집안일을 해야 쉴 수 있음.
+</td>
+</tr>
+<tr>
+<td>
+식물 키울 때
+</td>
+<td>
+흙의 수분을 감지하고 식물등으로 빛과 물을 잊지 않고 주며 온도를 관리함
+</td>
+<td>
+식물이 잘 자라는데에 필요한 모든 것을 빠지지 않고 해야함
+</td>
+</tr>
+<tr>
+<td>
+요리할 때
+</td>
+<td>
+자동으로 인식된 푸드 리스트로 AI가 추천 식단과 레시피을 만듬. QR코드를 찍으면 레시피가 조리기구에 입력됨
+</td>
+<td>
+냉장고를 열고 식재료를 확인하며 요리계획을 세우고 레시피를 서핑해야 함.
+</td>
+</tr>
+</table></div>
+
+
+
+
+
+
+
+<h2>스마트홈의 원리</h2>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/smarthouse-full-e07b8cf971f0f41a.png" alt="가상의 스마트홈의 모습이다. 집의 모든 곳에 네트워크가 깔려있다." loading="lazy" /><figcaption>가상의 스마트홈의 모습이다. 집의 모든 곳에 네트워크가 깔려있다.</figcaption></figure>
+
+<h3><span class="notion-gray">스마트홈이 사람을 잘 알고 똑똑하게 움직일수 있는 까닭은, 스마트홈 네트워크가 있기 때문이다. </span></h3>
+
+<h3><span class="notion-gray">스마트홈은 집에 펼쳐진 네트워크 위에서 집을 골똘히 살펴본다. 사람을 잘 알게 된 스마트홈은 똑똑해져서 디바이스와 사람 사이의 유기적인 상호작용을 만들어낸다. 그래서 사람과 주변 환경에 집이 맞추어 주도록 움직일 수 있는 것이다. </span></h3>
+
+<h3><span class="notion-gray">집이 스스로 움직이면, 사람은 살아가는 데에 있어 도움을 받는다. 사람이 스마트홈에서 살아갈 때, 집에서의 여러 수고로움과 집안일의 되풀이에서 해방되어 그 시간에 다른 것을 할 수 있게 된다. </span></h3>
+
+<h3><span class="notion-gray">집이 스스로 움직이면, 사람은 진정한 나만의 집에서 살 수 있다. 나만의 집에서는 사람의 취향과 삶의 패턴에 맞추어 집이 움직인다. 여기에서 사람은 내가 하고 싶은 것에 더 빠져들 수 있다.</span></h3>
+
+<h3><span class="notion-gray">따라서 스마트홈에서는 사람들의 삶의 질이 높아지고, 낭비되는 시간을 되찾을 수 있으며, 더 나은 삶을 살아갈 수 있다.</span></h3>
+
+
+
+
+
+
+
+
+
+<h2>스마트홈이 아닌 것</h2>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/2024-smartthings-app-04-2-2-easy.png" alt="스마트폰에서 디바이스를 앱이나 보이스로 원격 컨트롤 하는 것은 스마트홈에서 자주 볼 수 있다. 하지만, 이 것이 스마트홈이라고 할 수는 없다." loading="lazy" /><figcaption>스마트폰에서 디바이스를 앱이나 보이스로 원격 컨트롤 하는 것은 스마트홈에서 자주 볼 수 있다. 하지만, 이 것이 스마트홈이라고 할 수는 없다.</figcaption></figure>
+
+<h3 color="gray">
+스마트폰으로 전등을 켜고 끄는 것, 앱으로 에어컨을 컨트롤 하는 것은 사람들이 스마트홈 하면 흔히 떠올리는 그림이다.
+</h3>
+
+<h3 color="gray">
+그러나, 이 것은 단지 리모컨이 스마트 리모컨으로 바뀐 것일 뿐이다. 스마트 리모컨은 <b>스마트홈을 이루는 수 많은 기술 가운데 하나에 불과하며, 스마트홈이 아니다.</b>
+</h3>
+
+<h3 color="gray">
+그 까닭은, 스마트홈은 단순히 인터넷에 디바이스를 페어링한다고 지어지는 것이 아니기 때문이다. 
+</h3>
+
+<h3 color="gray">
+요즘 온-오프라인에서 열리는 강의와 토크쇼에서도 잘못된 스마트홈의 개념을 퍼뜨려 사람들에게 혼동을 일으키는 케이스가 많다. 유명한 스타 강사들조차 종종 “디바이스가 인터넷에 연결되면 스마트홈이다”와 같이 스마트홈을 틀리게 말하고 있다. 그러나 디바이스를 인터넷에 연결했다고 해서 곧바로 내 집이 스마트홈이 되는 것은 아니다. 
+</h3>
+
+<h3><span class="notion-gray">중요한 것은 인터넷 그 자체가 아니라, 디바이스끼리 이어진 네트워크의 위에서 이루어지는 유기적인 상호작용이다.</span></h3>
+
+<h3 color="gray">
+스마트홈이라면, 사람과 환경에 따라서 디바이스와 사람, 디바이스와 디바이스가 상호작용하고 내게 맞추어 똑똑하게<b> 움직여야 한다.</b>
+</h3>
+
+
+
+
+
+<h2>스마트홈의 목표</h2>
+
+<h3><span class="notion-gray">스마트홈의 궁극적인 목표는 자동으로 움직이는 집을 만들어서 사람의 사는 패턴과 선호도를 반영하는 나만의 집을 짓는 것이다.</span></h3>
+
+<h3><span class="notion-gray">그렇다면 이런 움직임은 어떻게 만들어질까?</span></h3>
+
+<h3><span class="notion-gray">다음 글인 </span><a href="../../docs/getting-started/automation-world.html"><span class="notion-blue">자동화 세계</span></a><span class="notion-gray">에서 알아볼 수 있다. </span></h3>
+
+
+
+
+
+
+
+<hr />
+
+<h3 color="gray">
+  스마트홈 입문 가이드  
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><div class="callout-box"><a href="../../docs/getting-started/home-vs-smarthome.html"><span class="notion-blue">집 vs 스마트홈</span></a></div></div><div class="notion-col"><div class="callout-box"><a href="../../docs/getting-started/automation-world.html"><span class="notion-blue">자동화 세계</span></a></div></div></div>
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/getting-started/home-vs-smarthome.html"><span class="muted small">← 이전 문서</span><strong>집 vs 스마트홈</strong></a><a class="pager-card pager-next" href="../../docs/getting-started/automation-world.html"><span class="muted small">다음 문서 →</span><strong>자동화 세계</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab active">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

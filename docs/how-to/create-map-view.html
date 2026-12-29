@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Map View를 만드는 법 · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link active">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>SmartThings를 쓰는 법</span>
+        <span>/</span>
+        <strong>Map View를 만드는 법</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">SmartThings를 쓰는 법</span>
+          <h1>Map View를 만드는 법</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2025.03.02. 에 업데이트 됨)
+</p>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/map-view/mapview-transparent-fit.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+
+
+
+
+
+
+<h2>무엇이 Map View 일까?</h2>
+
+<h3 color="gray">
+Map View는 3D 그래픽으로 보여지는 버추얼 세계의 스마트홈이다. SmartThings 유저는 Map View를 만들어서 집을 한 눈에 둘러보며 스마트홈을 컨트롤한다.
+</h3>
+
+<h3 color="gray">
+Map View는 장소와 방으로 이루어져 있다. 장소는 스마트홈이 커버하는 곳을 뜻하며, <b>방</b>은 장소를 여러 곳으로 나누어서 디바이스를 모아둘 수 있는 섹터이다. Map View와 장소와 방을 세팅하면 나의 집이 SmartThings에 보여진다.
+</h3>
+
+<h3 color="gray">
+Map View에서 IoT 디바이스를 컨트롤하면 현실의 집도 똑같이 움직이게 된다.
+</h3>
+
+<h3 color="gray">
+Map View에서는 빠르게  IoT 디바이스의 On/Off와 디테일한 볼륨, 밝기, 온도, 채널 등의 레벨을 컨트롤할 수 있다. 빠르게 디바이스의 상태를 둘러볼 수도 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>SmartThings에서 Map View에 들어가는 법</h2>
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-000-samsung.png" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-001-samsung.png" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<h3 color="gray">
+Map View는 SmartThings의 메인 스크린에서 오른쪽 위에 있는 [집 아이콘]을 눌러서 들어갈 수 있다. 집 아이콘은 [홈], [기기], [라이프], [자동화] 탭을 열었을 때 보여진다.
+</h3>
+
+<h3 color="gray">
+Map View가 없는 유저라면 [맵뷰 만들기]로 Map View를 만들 수 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>Map View에 버추얼 집을 만드는 4가지 방법</h2>
+
+<h3 color="gray">
+Map View에서 가장 먼저 할 것은 버추얼 집을 만드는 것이다. 
+</h3>
+
+<h3 color="gray">
+Map View는 평면도 찾기, 평면도 촬영하기, 손으로 그리기, 방과 벽 배치하기까지 모두 4가지 방법으로 집을 만들 수 있다. 
+</h3>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/map-view/mapview-options-full.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+<details><summary><span class="notion-gray">평면도 찾기</span></summary><div>> 지도에서 우리집 평면도를 찾아서 만들 수 있습니다. 아파트와 같은 공동주택만 평면도가 제공됩니다
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-002-samsung.png" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-003-samsung.png" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<h3 color="gray">
+‘평면도 찾기’는 Map View를 집의 평면도 데이터로 만드는 메뉴이다.
+</h3>
+
+<h3 color="gray">
+지도를 움직여서 나의 집을 찾거나, [검색]을 눌러서 집 이름을 찾아볼 수 있다. Map View에 이미 올라와 있는 평면도를 보고 누르기만 하면 빠르게 Map View에 버추얼 집을 만들 수 있다.
+</h3>
+
+
+
+
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-004-samsung.gif" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-005-samsung.gif" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<h3 color="gray">
+평면도 선택에서는 집의 레이아웃의 타입과 평수를 고를 수도 있다.  
+</h3>
+
+
+
+<div class="callout-box"><span class="notion-gray">내 집의 평면도와 같지만 기울기가 다르거나 대칭이 반대로 된 평면도가 있을 수 있어요. 그런 평면도를 고르더라도 다음을 눌러서 들어가는 ‘Map View 편집하기’의 ‘레이아웃’에서 집의 기울기와 대칭을 바꿀 수 있으니 안심하세요.  </span></div></div></details>
+
+<details><summary><span class="notion-gray">평면도 촬영하기</span></summary><div>> 평면도를 촬영하거나 평면도 이미지를 불러와서 만들 수 있습니다.
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-009-samsung.gif" alt="가이드 이미지" loading="lazy" /></figure>
+
+<h3 color="gray">
+‘평면도 촬영하기’는 Map View를 평면도가 그려진 사진으로 만드는 메뉴이다.
+</h3>
+
+<h3 color="gray">
+[이미지 불러오기]와 [사진 촬영]으로 평면도의 이미지를 가져오면 집의 생김새를 AI가 뽑아내어 그대로 Map View에 버추얼 집을 만들 수 있다.
+</h3>
+
+
+
+
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-009-samsung.png" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-010-samsung.png" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<h3 color="gray">
+[이미지 불러오기]는 Map View를 평면도가 그려진 사진으로 만드는 메뉴이다.
+</h3>
+
+<h3 color="gray">
+인터넷에서 다운로드한 평면도 이미지를 Map View로 불러와서 이미지를 가져오면 집의 생김새를 AI가 뽑아내어 그대로 Map View에 버추얼 집을 만들 수 있다.
+</h3></div></details>
+
+<details><summary><span class="notion-gray">손으로 그리기</span></summary><div>> 펜이나 손가락으로 우리집 구조를 직접 그려서 만들 수 있습니다.
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-006-samsung.gif" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-007-samsung.gif" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<h3 color="gray">
+‘손으로 그리기’는 Map View를 캔버스에 그려서 만드는 메뉴이다.
+</h3>
+
+<h3 color="gray">
+하얀 캔버스 위에 선과 네모를 그리면 그림 그대로 Map View에 버추얼 집을 만들 수 있다.
+</h3>
+
+<h3 color="gray">
+AI가 구불구불한 선을 곧바르게 펴줌으로서 집을 반듯하게 그려준다. 그림을 못 그리고 네모와 선을 긋는 데에 어려움을 겪는 똥손이 그리더라도 Map View에 쓸 수 있는 평면도를 누구나 쉽게 만들 수 있다.
+</h3>
+
+<div class="callout-box"><a href="https://gall.dcinside.com/m/smartthings/2915" target="_blank" rel="noopener noreferrer"><span class="notion-blue">스마트싱스 평면도 지리는 점</span></a></div>
+
+<h3 color="gray">
+S펜을 쓰면 더 섬세하고 디테일하게 그릴 수 있다.
+</h3></div></details>
+
+<details><summary><span class="notion-gray">방과 벽 배치하기</span></summary><div>> 사각형 모양의 방을 추가하거나 벽을 세워서 만들 수 있습니다.
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/map-view/smartthings-mapview-008-samsung.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+<h3 color="gray">
+‘방과 벽 배치하기’는 Map View를 ‘Map View 편집하기’에 있는 아이템을 드래그 앤 드롭으로 끌어서 만드는 메뉴이다.
+</h3>
+
+<h3 color="gray">
+‘Map View 편집하기’와 메뉴가 같다. 아래의 Map View 편집하기 문단에서 알아볼 수 있다.
+</h3></div></details>
+
+
+
+<h3 color="gray">
+이렇게 Map view에 집이 만들어졌다. 이제 집을 여러가지의 섹터로 나누어 방을 만들 수 있다.
+</h3>
+
+
+
+
+
+
+
+<h2><b>Map View 편집하기</b></h2>
+
+<h3 color="gray">
+편집하기는 Map View의 집을 꾸미는 커스텀 옵션의 모음이다. 
+</h3>
+
+<h3 color="gray">
+가운데 쪽의 Map View의 집과 아래 쪽의 아이템 리스트로 이루어져 있다.  아이템 리스트에서 아이템을 집어서 Map View에 끌어다 넣음으로써 Map View를 커스텀할 수 있다. 
+</h3>
+
+<h3 color="gray">
+Map View에는 <b>레이아웃 설정, 인테리어 꾸미기, 기기까지 </b>모두 3가지의 편집 옵션이 있다. 
+</h3>
+
+
+
+
+
+<h2>방을 만들어보기</h2>
+
+<h3 color="gray">
+비어 있는 방을 눌러서 새로운 방을 만들 수 있다. 
+</h3>
+
+<h3 color="gray">
+방을 누르고 [방 이름 설정하기]를 누르면 새로운 방을 만들 수 있는 팝업이 뜬다. 방의 이름을 쓰고 [추가]를 누르면 새로운 방이 만들어진다.
+</h3>
+
+<h3 color="gray">
+방 가운데에는 거실이 이미 만들어져 있을 것이다.  
+</h3>
+
+
+
+<h2>층을 만들어보기</h2>
+
+<h3 color="gray">
+스크린의 왼쪽 아래에 있는 [층 추가]를 눌러서 새로운 층을 만들 수 있다. Map View에서 새로운 층을 만드는 프로세스는 위에서 배운 ‘<b>Map View에 버추얼 집을 만드는 4가지 방법’ </b>문단에 나온 것과 같다.
+</h3>
+
+
+
+
+
+
+
+<h2>레이아웃</h2>
+
+
+
+<quote>
+방이나 벽을 추가하고 이동하여 레이아웃을 완성할 수 있습니다. 
+</quote>
+
+<h3 color="gray">
+레이아웃 메뉴에서는 집과 방의 생김새를 만들 수 있다.
+</h3>
+
+<h3 color="gray">
+방, 마당, 벽, 방 구분선으로 Map View에 만들어진 집을 잘게 나누어 새로운 방을 만든다. 만들어진 방은 사이즈와 줄맞춤과 대칭과 기울기를 쉽게 바꿀 수 있다. 방의 생김새도 네모 뿐만 아니라 세모, 사다리꼴로도 만들 수 있다. 
+</h3>
+
+
+
+<div class="callout-box"><span class="notion-gray">레이아웃에서는 집을 여러 방으로 나누는 것에만 포커스를 맞추어보세요. 문, 창문, 계단과 같이 집의 디테일을 꾸미는 아이템은 레이아웃을 짠 다음에 인테리어 메뉴에서 만들어보세요.  </span></div>
+
+
+
+<h2>인테리어</h2>
+
+<h3 color="gray">
+인테리어 메뉴에서는 <b>방의 비주얼을 꾸미는 데코레이션을 바꿀 수 있다.</b>
+</h3>
+
+<h3 color="gray">
+Map View로 만든 집에는 구조, 가구, 가전제품, 데코와 같이 여러 아이템을 더할 수 있다. Map View로 만든 집을 아이템으로 꾸밀 수록 <b>내가 사는 리얼월드의 집과 가까운 이미지가 만들어진다.</b>
+</h3>
+
+
+
+<h2>기기</h2>
+
+<h3 color="gray">
+기기 메뉴에서는 SmartThings의 방을 Map View의 방에 그대로 집어 넣을 수 있다.
+</h3>
+
+<h3 color="gray">
+SmartThings 방의 리스트를 드래그 앤 드롭으로 잡아서 Map View의 방에 집어 넣으면 그대로 Map View의 방에 SmartThings 방의 디바이스가 모두 들어간다.
+</h3>
+
+<h3 color="gray">
+아직 IoT 디바이스를 SmartThings에 붙이지 않은 유저들은 방의 리스트만 있을 것이다. 따라서 다음에 해야 할 것은 SmartThings에 IoT 디바이스 붙이기이다.
+</h3>
+
+
+
+
+
+
+
+<h2>이미 SmartThings에 IoT 디바이스 또는 허브가 있어요</h2>
+
+<div class="callout-box"><a href="../../docs/glossary/map-view.html"><span class="notion-blue">SmartThings Map View </span></a></div>
+
+
+
+
+
+
+
+<h2><b>SmartThings에 허브를 붙이기</b></h2>
+
+<h3 color="gray">
+Map View를 모두 만들었다면, 이제 SmartThings에 <b>IoT 디바이스</b>를 붙여서 방금까지 만들었던 Map View의 방 안에 집어넣을 수 있다.
+</h3>
+
+<h3 color="gray">
+SmartThings에 있는 <b>IoT 디바이스</b>를 붙이면 방 안을 모니터링하고 자동화를 만들어 방을 바라는대로 움직일 수 있다. 그리고 이러한 IoT 디바이스를 방금까지 만들었던 Map View에서 컨트롤할 수 있다.
+</h3>
+
+<h3 color="gray">
+가장 먼저 붙일 IoT 디바이스는 허브이다. 허브는 스마트홈의 코어가 되는 디바이스로, SmartThings에 붙일 첫 번째 디바이스이다.
+</h3>
+
+<h3 color="gray">
+다음 글인 허브를 SmartThings에 붙이기 에서 알아볼 수 있다.
+</h3>
+
+
+
+
+
+
+
+<hr />
+
+<h3 color="gray">
+<span class="notion-gray"> </span><span class="notion-gray"></span><span class="notion-gray"> SmartThings를 쓰는 법</span>
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><div class="callout-box"><a href="../../docs/how-to/install-smartthings.html"><span class="notion-blue">SmartThings를 설치하기</span></a></div></div><div class="notion-col"><div class="callout-box"><a href="../../docs/how-to/connect-hub.html"><span class="notion-blue">허브를 SmartThings에 붙이기</span></a></div></div></div>
+
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/how-to/install-smartthings.html"><span class="muted small">← 이전 문서</span><strong>설치하는 법</strong></a><a class="pager-card pager-next" href="../../docs/how-to/connect-hub.html"><span class="muted small">다음 문서 →</span><strong>허브 연결하기</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab active">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

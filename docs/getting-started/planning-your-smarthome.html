@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>스마트홈을 지을 계획 세우기 · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link active">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>스마트홈 입문 가이드</span>
+        <span>/</span>
+        <strong>스마트홈을 지을 계획 세우기</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">스마트홈 입문 가이드</span>
+          <h1>스마트홈을 지을 계획 세우기</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2025.03.02. 에 업데이트 됨)
+</p>
+
+
+
+<h2>스마트홈을 지을 플랜을 세우는 것은 왜 중요할까?</h2>
+
+<h3 color="gray">
+스마트홈을 만들고자 하는 의지가 있다면 플랜이 없어도 바라는 스마트홈을 지을 수 있다. 그런데 플랜을 세운다면 스마트홈을 짓는 데에 걸리는 시간과 돈을 아낄 수 있다.
+</h3>
+
+<h3 color="gray">
+스마트홈을 짓는 데에 있어 플랜을 세우는 것은 청사진을 만드는 것과 같다. 집을 지을 때도 청사진이 필요하듯이, 스마트홈을 지을 때도 어느 정도는 청사진이 있어야 시행착오를 덜면서 내가 짓고 싶은 스마트홈을 만들 수 있다.
+</h3>
+
+<h3 color="gray">
+플랜은 언제든지 바뀔 수 있다. 플랜은 처음부터 튼튼히 짜서 그대로 밀고 나갈 수도 있지만, 스스로에게 너그러운 마음을 가지고 필요에 따라 바꾸어 나가는 것도 좋다.
+</h3>
+
+
+
+
+
+
+
+<h2>스마트홈을 짓기 앞서 빠른 시작 마법사를 써 보기</h2>
+
+<h3>
+ <span class="notion-gray"> 빠른 시작 마법사</span>
+</h3>
+
+<div class="callout-box"><a href="../../docs/wizard/index.html"><span class="notion-blue">빠른 시작 마법사 바로가기</span></a></div>
+
+
+
+
+
+<h2>
+1\. 내가 살고 싶은 스마트홈의 컨셉을 떠올리기  
+</h2>
+
+<h3 color="gray">
+먼저 <b>어떤 스마트홈에서 살고 싶은 지</b>를 아는 것이 좋다. 사람마다 바라는 스마트홈의 생김새는 저마다 다르기 때문이다.
+</h3>
+
+<h3 color="gray">
+만약 바라는 스마트홈의 컨셉을 떠올리기 어렵다면, 스마트싱스 갤러리에서 스마트홈의 레퍼런스를 보는 것이 좋다. 
+</h3>
+
+<h3 color="gray">
+이미 만들어진 스마트홈 레퍼런스를 찾아보는 것은 매우 도움이 된다. 아이디어를 얻을수 있고, 따라서 만들기 좋으며, 스마트홈을 더 많이 알게 됨으로써 나만의 <b>스마트홈의 컨셉도</b> 더 단단해질 수 있다.
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:33.33fr 33.33fr;"><div class="notion-col"><div class="callout-box"><img src="../../assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" /><a href="https://gall.dcinside.com/smartthings" target="_blank" rel="noopener noreferrer"><span class="notion-blue">스싱갤 Dcinside → </span></a></div></div><div class="notion-col"><div class="callout-box"><img src="../../assets/images/brand/smartthings-logo.svg" alt="" class="inline-logo" /><a href="https://www.facebook.com/groups/smartthingsgallery" target="_blank" rel="noopener noreferrer"><span class="notion-blue">스싱갤 Facebook → </span></a></div></div></div>
+
+
+
+
+
+
+
+<h2>2. 자동화의 스케일을 잡기</h2>
+
+<h3 color="gray">
+내가 고른 스마트홈의 컨셉을 자동화로 만들었을 때, 어느 정도의 레벨로 짜면 좋을 지 어림잡아본다. 
+</h3>
+
+<h3 color="gray">
+예를 들어, ‘방에 들어가면 On / 나가면 Off’로 끝나는 불 자동화의 스케일인지, 사람이 들어오는 때와 자는 지의 조건을 더하고 집의 공기 상태를 알려 주면서 알림과 듣고 있는 노래의 이퀄라이저 이펙트까지 보여줄 수 있는 엔터테인먼트 시스템의 스케일인지 알아볼 수 있다.
+</h3>
+
+<h3 color="gray">
+자동화의 스케일을 잡으면 자동화를 짜는 도구와 프로토콜과 디바이스의 타입을 고를 수 있다.
+</h3>
+
+<h3 color="gray">
+SmartThings에는 자동화를 짤 수 있는 수 많은 도구가 있다. 쉽고 깔끔한 자동화부터 하드코어 자동화까지 바라는 대로 만들 수 있다. 자동화의 스케일을 잡으면서 어떠한 도구를 쓰면 가려진다.
+</h3>
+
+<h3 color="gray">
+SmartThings는 오픈 플랫폼으로서 여러 프로토콜의 여러 타입의 디바이스를 페어링할 수 있다. 자동화의 스케일을 잡으면서 어떤 프로토콜의 어떤 타입의 디바이스를 쓰면 좋을 지 가려진다.
+</h3>
+
+
+
+
+
+
+
+<h2>3.<b> 디바이스의 리스트를 만들기  </b></h2>
+
+<h3 color="gray">
+자동화에 있어야 하는 디바이스의 타입을 찾아서 체크 리스트를 만들 수 있다. 리스트를 만들게 되면 디바이스를 더 쉽게 잘 고를 수 있다.
+</h3>
+
+<h3 color="gray">
+리스트를 만들 때는 디바이스의 타입, 자동화, 프로토콜, 둘 자리를 살펴보는 것이 좋다.
+</h3>
+
+<h3 color="gray">
+아래의 리스트는 스마트홈을 지을 때 쓰는 디바이스의 타입 리스트의 예시이다.
+</h3>
+
+
+
+<div class="notion-table-wrap"><table class="notion-table">
+<colgroup>
+<col width="45" />
+<col width="102" />
+<col width="128" />
+<col width="123" />
+<col width="95" />
+<col width="138" />
+</colgroup>
+<tr>
+<td>
+랭킹
+</td>
+<td>
+<b>디바이스</b>
+</td>
+<td>
+<b>자동화</b>
+</td>
+<td>
+<b>프로토콜</b>
+</td>
+<td>
+<b>둘 자리</b>
+</td>
+<td>
+<b>그밖에 알아둘 것</b>
+</td>
+</tr>
+<tr>
+<td>
+1
+</td>
+<td>
+<b>허브</b>
+</td>
+<td>
+-
+</td>
+<td>
+Zigbee, Matter, Z-Wave
+</td>
+<td>
+거실 TV다이,<br />침대 옆 탁자
+</td>
+<td>
+-
+</td>
+</tr>
+<tr>
+<td>
+2
+</td>
+<td>
+<b>스마트 스피커</b>
+</td>
+<td>
+기상 자동화,<br />영화모드 자동화
+</td>
+<td>
+Wi-Fi
+</td>
+<td>
+거실, 침실
+</td>
+<td>
+IR리모컨이 있는지,<br />Bixby를 쓰는 법
+</td>
+</tr>
+<tr>
+<td>
+3
+</td>
+<td>
+<b>IoT 스위치</b>
+</td>
+<td>
+불 자동화,<br />기상 자동화,<br />외출 자동화,<br />잠 자동화
+</td>
+<td>
+Zigbee, Matter, Wi-Fi
+</td>
+<td>
+스위치 박스
+</td>
+<td>
+스위치 설치<br />배선 방법
+</td>
+</tr>
+<tr>
+<td>
+4
+</td>
+<td>
+<b>재실 센서</b>
+</td>
+<td>
+불 자동화, <br />PC On/Off 자동화,<br />외출 자동화,<br />잠 자동화
+</td>
+<td>
+Zigbee, Z-Wave
+</td>
+<td>
+각 방 입구
+</td>
+<td>
+감지 범위,<br />배터리의 타입
+</td>
+</tr>
+<tr>
+<td>
+5
+</td>
+<td>
+<b>스마트태그</b>
+</td>
+<td>
+외출 자동화,<br />팻 케어 자동화
+</td>
+<td>
+Galaxy Find Network
+</td>
+<td>
+가방, 자전거, 차, 파우치, 지갑, 개목줄
+</td>
+<td>
+배터리의 타입,<br />SmartThings Find를 쓰는 법
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+<b>IoT 자동 급식기</b>
+</td>
+<td>
+외출 자동화,<br />팻케어 자동화
+</td>
+<td>
+Zigbee
+</td>
+<td>
+개집 앞
+</td>
+<td>
+SmartThings Pet Care 쓰는 법
+</td>
+</tr>
+<tr>
+<td>
+7
+</td>
+<td>
+<b>공기질 센서</b>
+</td>
+<td>
+공기조화 자동화,<br />방범 자동화,<br />팻 케어 자동화
+</td>
+<td>
+Zigbee, Wi-Fi
+</td>
+<td>
+방마다 탁자 위에
+</td>
+<td>
+배터리의 타입,<br />SmartThings Air Care를 쓰는 법
+</td>
+</tr>
+<tr>
+<td>
+8
+</td>
+<td>
+<b>공기청정기</b>
+</td>
+<td>
+공기조화 자동화,<br />외출 자동화,<br />잠 자동화,
+</td>
+<td>
+Wi-Fi
+</td>
+<td>
+거실,<br />자는 방,<br />작업방
+</td>
+<td>
+필터 교체 주기,<br />필터의 값,<br />SmartThings Air Care를 쓰는 법
+</td>
+</tr>
+<tr>
+<td>
+9
+</td>
+<td>
+<b>제습기</b>
+</td>
+<td>
+공기조화 자동화,<br />외출 자동화,<br />잠 자동화
+</td>
+<td>
+Wi-Fi
+</td>
+<td>
+자는 방
+</td>
+<td>
+연속 배수가 되는 지,<br />SmartThings Air Care를 쓰는 법
+</td>
+</tr>
+<tr>
+<td>
+10
+</td>
+<td>
+<b>창문 개폐기</b>
+</td>
+<td>
+공기조화 자동화,<br />외출 자동화,<br />방범 자동화,<br />잠 자동화
+</td>
+<td>
+Zigbee, Wi-Fi
+</td>
+<td>
+방의 창문
+</td>
+<td>
+설치 방법,<br />배터리의 타입
+</td>
+</tr>
+<tr>
+<td>
+11
+</td>
+<td>
+<b>문열림센서</b>
+</td>
+<td>
+공기조화 자동화,<br />외출 자동화,<br />방범 자동화,<br />잠 자동화
+</td>
+<td>
+Zigbee, Matter, Z-Wave
+</td>
+<td>
+방의 창문
+</td>
+<td>
+배터리의 타입
+</td>
+</tr>
+<tr>
+<td>
+12
+</td>
+<td>
+<b>IoT 플러그</b>
+</td>
+<td>
+가습기 자동화,<br />전기장판 자동화,<br />외출 자동화
+</td>
+<td>
+Zigbee, Matter, Wi-Fi, Z-Wave
+</td>
+<td>
+방의 콘센트
+</td>
+<td>
+최대 전력량,<br />옆 플러그와의 간섭,<br />정전보상
+</td>
+</tr>
+<tr>
+<td>
+13
+</td>
+<td>
+<b>IoT 도어락</b>
+</td>
+<td>
+방범 자동화,<br />외출 자동화
+</td>
+<td>
+Zigbee, Wi-Fi
+</td>
+<td>
+현관
+</td>
+<td>
+배터리의 타입,<br />푸쉬풀이 되는 지,<br />Samsung Wallet을 쓰는 법
+</td>
+</tr>
+<tr>
+<td>
+14
+</td>
+<td>
+<b>IoT 커튼 / <br />IoT 블라인드</b>
+</td>
+<td>
+기상 자동화,<br />영화모드 자동화,<br />잠 자동화
+</td>
+<td>
+Zigbee, Matter, Wi-Fi
+</td>
+<td>
+창문
+</td>
+<td>
+창문의 길이,<br />레일 설치와 커스텀<br />디자인과 컬러
+</td>
+</tr>
+<tr>
+<td>
+15
+</td>
+<td>
+<b>IoT 카메라</b>
+</td>
+<td>
+방범 자동화,<br />불 자동화,<br />팻 케어 자동화
+</td>
+<td>
+Wi-Fi
+</td>
+<td>
+현관, <br />개집 앞
+</td>
+<td>
+-
+</td>
+</tr>
+</table></div>
+
+<h3 color="gray">
+디바이스 가운데 랭킹을 매기는 것은 매우 좋다. 어떤 디바이스를 먼저 사야하는지 알 수 있기 때문이다.
+</h3>
+
+<h3 color="gray">
+디바이스 가운데 어떠한 타입의 배터리가 쓰이는 지 알아보는 것은 매우 좋다. 배터리를 미리 사두거나 배터리를 갈아 껴야 할 때에 맞추어 쉽게 살 수 있기 때문이다.
+</h3>
+
+<h3 color="gray">
+디바이스를 어디에 둘지 알아보는 것은 매우 좋다. SmartThings Map View로 가상의 집을 만들면 쉽게 3D로 알아볼 수도 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>4.<b> 예산 짜기와 디바이스 고르기</b></h2>
+
+<h3 color="gray">
+IoT 디바이스의 값과 시공, 인테리어, 소모품 등에 들어 갈 예산을 짠다. 
+</h3>
+
+<h3 color="gray">
+IoT 디바이스 가운데에는 시공을 해야 하거나 소모품을 쓰는 디바이스도 있음을 알아야 한다. 예를 들면 전열교환기는 천장에 배관과 벽지를 시공해야 한다. IoT 전구는 스탠드 또는 소켓이 있어야 한다. 공기청정기는 때마다 필터를 갈아야 한다.
+</h3>
+
+<h3 color="gray">
+예산을 짜면 그것에 맞는 디바이스를 고를 수 있다. 국내외 쇼핑몰에서 SmartThings에 페어링되는 IoT 디바이스들을 찾을 수 있다. 
+</h3>
+
+<h3 color="gray">
+스마트홈은 디바이스 몇 가지만으로도 시작할 수 있다. 적은 예산으로도 스마트홈을 시작할 수 있다. 그 것은 앞으로 집을 모두 스마트홈으로 만들게 끔 늘려나가면 되기 때문이다. 
+</h3>
+
+<h3 color="gray">
+많은 유저는 스마트홈을 한 번에 몰아서 짓지 않으며, 쓰임새와 예산이 늘어남에 따라 IoT 디바이스를 늘려간다. 
+</h3>
+
+<h3 color="gray">
+스마트홈은 한 번에 몰아서 지을 수도 있다. 많은 예산으로 자동화에 있어야 하는 디바이스를 모두 모아서 인테리어와 시공까지 한꺼번에 하면 뜻대로 빠르게 큰 스마트홈을 지을 수 있다.
+</h3>
+
+
+
+
+
+
+
+<h2>이제 SmartThings로 나만의 스마트홈 짓기</h2>
+
+<h3 color="gray">
+지금까지 스마트홈의 첫걸음을 거쳐서 스마트홈을 알아보고 플랜을 세웠다. 이제는 나만의 스마트홈을 지어 볼 때이다.
+</h3>
+
+<h3><span class="notion-gray">SmartThings로 누구나 쉽게 스마트홈을 지을 수 있다. </span></h3>
+
+<h3 color="gray">
+<span class="notion-gray">사람이 다가오면 불켜지고, 날씨에 맞춰 습도와 온도가 조절되며, 패션을 추천한다. 가족의 건강을 지키고, 식단을 짜며, 반려동물과 식물이 자라게 돕는다. SmartThings가 있으면 스마트홈이 나를 이해하게 만들 수 있다. </span>
+</h3>
+
+<h3><span class="notion-gray">SmartThings로 스마트홈 짓기의 첫 글인 SmartThings를 설치하기 에서 알아볼 수 있다.</span></h3>
+
+
+
+
+
+<h3><span class="notion-gray"> </span><span class="notion-gray"></span><span class="notion-gray"> SmartThings를 쓰는 법</span></h3>
+
+<div class="callout-box"><a href="../../docs/how-to/install-smartthings.html"><span class="notion-blue">SmartThings를 설치하기</span></a></div>
+
+
+
+<hr />
+
+<h3 color="gray">
+  스마트홈 입문 가이드  
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><div class="callout-box"><a href="../../docs/getting-started/what-is-iot-protocol.html"><span class="notion-blue">무엇이 IoT 프로토콜일까?</span></a></div></div><div class="notion-col"><div class="callout-box">마지막 글입니다.</div></div></div>
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/getting-started/what-is-iot-protocol.html"><span class="muted small">← 이전 문서</span><strong>무엇이 IoT 프로토콜일까?</strong></a><a class="pager-card pager-next" href="../../docs/how-to/install-smartthings.html"><span class="muted small">다음 문서 →</span><strong>설치하는 법</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab active">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

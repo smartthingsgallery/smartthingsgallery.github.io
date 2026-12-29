@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>무엇이 허브일까? · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link active">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>스마트홈 입문 가이드</span>
+        <span>/</span>
+        <strong>무엇이 허브일까?</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">스마트홈 입문 가이드</span>
+          <h1>무엇이 허브일까?</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2026.07.27. 에 업데이트 됨)
+</p>
+
+
+
+<h3 color="gray">
+스마트홈에서 사람의 손이 닿지 않아도 불이 켜지고, PC와 공기청정기가 켜지며, 문이 잠기는 순간 온도와 에너지가 알아서 세팅된다. 이 모든 일은 마치 마법처럼 보이지만, 사실 그 뒤쪽에는 허브가 있다.
+</h3>
+
+<h3 color="gray">
+많은 사람들은 흔히 스마트홈을 앱과 디바이스의 모음으로만 알고 있지만, 현대적인 스마트홈에 허브가 없으면 아무 일도 일어나지 않는다.
+</h3>
+
+
+
+
+
+
+
+<h2><b>허브의 뜻</b></h2>
+
+<h3><span class="notion-gray">허브는 ’</span><b><span class="notion-gray">스마트홈의 머리’</span></b><span class="notion-gray">다. </span></h3>
+
+<h3 color="gray">
+<span class="notion-gray">현대적인 스마트홈은 허브를 중심으로 움직인다. </span><b>허브가 스마트홈의 한가운데에서 사람 대신에 집을 움직이는</b> 높<b>은 자리에 앉아 있으면서 스마트홈을 만들고 네트워크, 디바이스, 자동화를 컨트롤하는 크리티컬한 일을 맡는다. </b>
+</h3>
+
+<h3>
+<span class="notion-gray">허브의 모든 일은 24시간 내내 실시간으로 일어난다. 허브는 스마트홈 네트워크를 만든다. 허브는 IoT 디바이스를 하나로 뭉쳐서 상호작용을 주고 받게 한다. 허브는 자동화를 연산하고 처리해서 직접 돌리고 스토리지에 담아두어 끝없이 불러올 수 있게 한다.</span> 
+</h3>
+
+<h3><span class="notion-gray">이러한 허브 덕분에 오늘날 현대적인 스마트홈이 지어질 수 있다.</span></h3>
+
+
+
+
+
+
+
+<h2><b>허브가 다른 IoT 기기와는 다르게 많은 일을 하는 까닭</b></h2>
+
+<h3><span class="notion-gray">허브는 처음부터 어떠한 하나의 일만 하도록 만들어진 기기가 아니다. 그래서 스마트홈을 처음 접하는 사람에게 허브는 조금 이상한 기기처럼 보일 수 있다.</span></h3>
+
+<h3 color="gray">
+조명은 불을 켜고, 공기청정기는 공기를 깨끗이 하고, 도어락은 문을 잠근다. 이런 기기의 쓰임새는 나올 때부터 이미 만들어져 있고, 유저들은 그런 기기를 제 쓰임새에 맞게 쓰게 된다. 하지만 허브는 다르다. 허브는 <b>사용자가 자기 집에 맞는 시스템을 구축할 수 있는 바탕을 마련해 주는 디바이스이다. </b>
+</h3>
+
+<h3 color="gray">
+허브는 스마트홈 유저가 어떤 기기를 붙이고, 어떤 자동화를 짜는 지에 따라, 계속 새로운 일을 받아들이게 된다. 허브는 어떤 사람에게 자동불 자동화를 위한 시스템이 되고, 어떤 사람에게는 보안 시스템이 되며, 어떤 사람에게는 공기를 케어하는 공기조화 시스템이 된다.
+</h3>
+
+<h3 color="gray">
+그리고 그 모든 집의 확장은 허브의 위에서 이루어진다. 허브에 의해서 기기의 쓰임새가<b> 유저의 뜻으로 완성되는 것이다. 덕분에</b> 사람들은 내 집에 어떠한 IoT 기기와 서비스를 연결할지, 어떠한 자동화를 만들지, 어떤 네트워크를 쓸지, 어떠한 일을 맡길지를 고르게 된다. 
+</h3>
+
+<h3 color="gray">
+허브는 이러한 ‘스마트홈의 머리’로써의 몇 가지 특징이 있다. 
+</h3>
+
+
+
+
+
+
+
+
+
+<h2><b>디바이스 연결의 중심</b></h2>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/smartthings-station-2.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+
+
+<h3><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a><span class="notion-gray">는 여러 메이커의 수 많은 IoT 디바이스를 하나로 묶는다. </span></h3>
+
+<h3><span class="notion-gray">허브에는 IoT 디바이스가 저마다 가지고 있는 특성들을 알아 듣는 힘이 있다. IoT 디바이스에는 저마다 다른 페어링 프로세스와 데이터를 다루는 룰이 있다.</span></h3>
+
+<h3><span class="notion-gray">허브에는 이러한 요구를 받아들여 </span><a href="../../docs/glossary/smartthings-edge.html"><span class="notion-blue-bg">하나로 표준화하는 시스템</span></a><span class="notion-gray">이 밑바탕에서 돌아가고 있다.</span></h3>
+
+<h3><span class="notion-gray">이로써 서로 다른 디바이스들이 허브를 거쳐서 스마트홈에서 완벽히 하나의 시스템으로 돌아간다.</span></h3>
+
+
+
+
+
+
+
+<h2>스마트홈 네트워크의 기지국</h2>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/hub/hub-connected-devices2x.svg" alt="가이드 이미지" loading="lazy" /></figure>
+
+<p color="gray" />
+
+<h3 color="gray">
+<a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a>는 여러 저전력 네트워크를 만들어낸다. 이 저전력 네트워크 위에서 허브와 IoT 디바이스는 서로 이야기하며 데이터를 주고 받는다.
+</h3>
+
+<h3 color="gray">
+허브의 네트워크에는 저마다 다른 프로토콜이 쓰인다. 프로토콜에는 널리 알려진 Wi-Fi와 함께 Zigbee, Z-Wave, Thread, Matter, Galaxy Find Network 등이 있다. 
+</h3>
+
+<h3><span class="notion-gray">허브는 네트워크들의 한가운데에서 이러한 프로토콜을 모두 알아듣고 서로 알아들을 수 있게 번역해서 여러 네트워크들을 하나로 잇는다. </span></h3>
+
+<h3><span class="notion-gray">그리고 여러 네트워크로부터 건네받은 데이터를 SmartThings Cloud로 보내서 사람들이 스마트홈을 앱으로 어디에서나 손쉽게 컨트롤 수 있도록 돕는다.</span></h3>
+
+
+
+
+
+
+
+<h2><b>자동화의 뇌</b></h2>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/hub/hub-routine2x.svg" alt="가이드 이미지" loading="lazy" /></figure>
+
+
+
+<h3><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg"> SmartThings Hub </span></a><span class="notion-gray">는 자동화 프로세스를 실시간으로 돌리며 디바이스를 움직인다.</span></h3>
+
+<h3><span class="notion-gray">허브는 자동화를 허브의 스토리지 안에 담아두고 If와 Then이라고 불리는 ‘언제 실행할까요?’ 와 ‘무엇을 할까요?’로 이루어진 로직을 허브에 깔아둔다. 그리고 자동화가 돌아갈 때 허브에 깔아둔 로직을 꺼내서 허브 안에서 실시간으로 돌린다.</span></h3>
+
+<h3>
+<span class="notion-gray">허브 안에서 자동화의 모든 프로세스를 다루면서 스피드가 빠르고, 보안을 지키면서도, 인터넷이 끊겨도 홀로 오롯이 자동화를 돌릴 수 있다.</span> 
+</h3>
+
+
+
+
+
+
+
+<h2>엣지 드라이버의 런처</h2>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/welcome-1-2024-check-all2x.svg" alt="가이드 이미지" loading="lazy" /></figure>
+
+<h3 color="gray">
+<a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg"> SmartThings Hub </span></a>는 엣지 드라이버를 켜는 런처이다.
+</h3>
+
+<h3 color="gray">
+엣지 드라이버는 SmartThings에 여러 IoT 디바이스와 서비스를 붙여주는 세팅 프로그램이다. 엣지 드라이버는 IoT 디바이스의 페어링에 있어야 하는 데이터를 허브에게 건네주는 일을 한다. 허브는 엣지 드라이버로부터 받은 데이터로 디바이스를 페어링한다.
+</h3>
+
+<h3><span class="notion-gray">누구나 허브의 스토리지에 엣지 드라이버를  깔 수 있다. 덕분에 사람들은 바라는 대로 IoT 디바이스와 서비스를 SmartThings에 붙일 수 있다.</span></h3>
+
+<h3 color="gray">
+<b>허브가 드라이버 소프트웨어의 런처가 되면서</b> 스마트홈의 스케일과 커스터마이즈 자유도가 매우 높아진다.
+</h3>
+
+
+
+
+
+
+
+<h2>SmartThings Hub가 없는 스마트홈의 한계</h2>
+
+<div class="callout-box"><a href="https://gall.dcinside.com/m/smartthings/3756" target="_blank" rel="noopener noreferrer"><span class="notion-blue">왜 스마트홈에 반드시 허브를 써야 하는지 스싱1년차 뉴비가 설명함</span></a></div>
+
+<h3><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a><span class="notion-gray">가 없는 인터넷 만으로 이루어진 스마트홈의 네트워크는 근본적인 한계가 있다. </span></h3>
+
+<h3><span class="notion-gray">많은 IoT 디바이스들은 전기를 적게 쓰려고 설계부터 저전력 아키텍처로 짜여진다. 여기서 Wi-Fi는 많은 전력을 쓰기 때문에, 실시간으로 전기를 쓰면서도 크기가 작은 IoT 디바이스에 쓰기에는 적절하지 않다.</span></h3>
+
+<h3><span class="notion-gray">저전력 아키텍처를 만들려면 지켜야 하는 것이 있다. OS로는 Tizen RT, RTOS 리눅스와 같이 최소한의 동기식이나 비동기식 통신과 초소형 컴퓨팅에 쓸 수 있는 OS가 쓰인다. 서버는 MQTT 통신으로 매우 적은 전력과 패킷량만으로 통신이 되도록 만들어진다. 통신 프로토콜로는 Zigbee, Z-wave, Thread 등의 저전력 프로토콜이 쓰인다.</span></h3>
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/image-2.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+<h3><span class="notion-gray">이렇게 만들어진 IoT 제품은 </span><b><span><u>인터넷 클라우드와</u></span></b><span><u> 다이렉트로 붙일 수 없다.</u></span><span class="notion-gray"> 뿐만 아니라 Wi-Fi나 모바일 데이터와 같은 인터넷에 붙을 수 없다.</span></h3>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/general/image-5.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+<h3><span class="notion-gray">그러므로 IoT 제품과 SmartThings Cloud 사이에서 서로의 데이터를 알아들으면서도 데이터를 알아듣게 번역해서 넘겨줄 수 있는 허브가 있어야 한다. 그것이 바로 </span><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue-bg">SmartThings Hub</span></a><span class="notion-gray">이다.</span></h3>
+
+
+
+
+
+
+
+<h2>허브에 대해 더 디테일하게 알고 싶어요</h2>
+
+<div class="callout-box"><a href="../../docs/devices/smartthings-hub.html"><span class="notion-blue">SmartThings Hub</span></a></div>
+
+
+
+
+
+
+
+<h2>오픈 플랫폼 SmartThings</h2>
+
+<h3 color="gray">
+허브는 SmartThings 플랫폼 위에서 돌아가는 IoT 디바이스이다. 
+</h3>
+
+<h3 color="gray">
+플랫폼은 스마트홈 소프트웨어의 밑바탕이 되어, 허브에게 어떻게 움직여야 하는 지 알려주고 힘을 불어넣어 준다. 따라서 허브가 어떤 플랫폼 위에서 돌아가는 지에 따라, 앞으로 붙일 수 있는 IoT 디바이스, 자동화, 소프트웨어는 물론이고 스마트홈이 돌아가는 원리까지 달라진다.
+</h3>
+
+<h3 color="gray">
+그리고 SmartThings는 자유롭게 여러 IoT 디바이스, 프로토콜, 서비스를 하나로 묶어주는 오픈 플랫폼이다.
+</h3>
+
+<h3 color="gray">
+SmartThings가 플랫폼 가운데에서도 오픈 플랫폼이기 때문에, 스마트홈 유저들이 수 많은 브랜드의 IoT 디바이스와 새로운 서비스를 허브에 자유롭게 붙일 수 있게 된다. 오픈 플랫폼은 이러한 자유로움을 바탕으로, 스마트홈을 바라는 대로 세팅해서 진정한 스마트홈을 지을 수 있게 한다.
+</h3>
+
+<h3><span class="notion-gray">다음 글인 </span><a href="../../docs/getting-started/open-vs-closed-platform.html"><span class="notion-blue">오픈 플랫폼 vs 폐쇄형 플랫폼</span></a><span class="notion-gray"> 에서 알아볼 수 있다. </span></h3>
+
+
+
+
+
+
+
+<hr />
+
+<h3 color="gray">
+  스마트홈 입문 가이드  
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><div class="callout-box"><a href="../../docs/getting-started/what-is-automation.html"><span class="notion-blue">무엇이 자동화일까?</span></a></div></div><div class="notion-col"><div class="callout-box"><a href="../../docs/getting-started/open-vs-closed-platform.html"><span class="notion-blue">오픈 플랫폼 vs 폐쇄형 플랫폼</span></a></div></div></div>
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/getting-started/what-is-automation.html"><span class="muted small">← 이전 문서</span><strong>무엇이 자동화일까?</strong></a><a class="pager-card pager-next" href="../../docs/getting-started/open-vs-closed-platform.html"><span class="muted small">다음 문서 →</span><strong>오픈 vs 폐쇄형 플랫폼</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab active">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>

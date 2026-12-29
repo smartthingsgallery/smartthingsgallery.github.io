@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartThings를 설치하는 법 · 스마트싱스 갤러리 가이드북</title>
+  <link rel="icon" href="../../assets/images/brand/smartthings-logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/style.css" />
+</head>
+<body data-root="../../">
+  <header class="topbar">
+    <div class="topbar-left">
+      <button id="menu-toggle" class="icon-btn" aria-label="목차 열기">☰</button>
+      <a href="../../index.html" class="brand">
+        <img src="../../assets/images/brand/smartthings-logo.svg" alt="SmartThings" class="brand-logo" />
+        <span>스마트싱스 갤러리 가이드북</span>
+      </a>
+    </div>
+    <div class="topbar-right">
+      <div class="search-wrap">
+        <input type="search" id="global-search" class="search-input" placeholder="문서 검색..." aria-label="문서 검색" autocomplete="off" />
+        <div id="search-results" class="search-results hidden"></div>
+      </div>
+      <button id="theme-toggle" class="icon-btn" aria-label="테마 전환">🌙</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="문서 목차">
+      <a href="../../index.html" class="nav-link">홈으로</a>
+<div class="nav-group"><p class="nav-title">시작하기</p>
+<a href="../../docs/getting-started/home-vs-smarthome.html" class="nav-link">집 vs 스마트홈</a>
+<a href="../../docs/getting-started/what-is-smarthome.html" class="nav-link">무엇이 스마트홈일까?</a>
+<a href="../../docs/getting-started/automation-world.html" class="nav-link">자동화 세계</a>
+<a href="../../docs/getting-started/what-is-automation.html" class="nav-link">무엇이 자동화일까?</a>
+<a href="../../docs/getting-started/what-is-hub.html" class="nav-link">무엇이 허브일까?</a>
+<a href="../../docs/getting-started/open-vs-closed-platform.html" class="nav-link">오픈 vs 폐쇄형 플랫폼</a>
+<a href="../../docs/getting-started/what-is-iot-protocol.html" class="nav-link">무엇이 IoT 프로토콜일까?</a>
+<a href="../../docs/getting-started/planning-your-smarthome.html" class="nav-link">스마트홈 계획 세우기</a>
+</div>
+<div class="nav-group"><p class="nav-title">SmartThings 사용법</p>
+<a href="../../docs/how-to/install-smartthings.html" class="nav-link active">설치하는 법</a>
+<a href="../../docs/how-to/create-map-view.html" class="nav-link">Map View 만들기</a>
+<a href="../../docs/how-to/connect-hub.html" class="nav-link">허브 연결하기</a>
+<a href="../../docs/how-to/invite-members.html" class="nav-link">멤버 초대 및 권한</a>
+<a href="../../docs/how-to/create-hub-group.html" class="nav-link">허브 그룹 만들기</a>
+<a href="../../docs/how-to/find-nearby-devices.html" class="nav-link">주변 기기 찾기</a>
+<a href="../../docs/how-to/galaxy-upcycle.html" class="nav-link">Galaxy Upcycle</a>
+</div>
+<div class="nav-group"><p class="nav-title">최적화 기법</p>
+<a href="../../docs/optimization/cloud-vs-local.html" class="nav-link">클라우드 vs 로컬</a>
+<a href="../../docs/optimization/hub-placement.html" class="nav-link">허브 위치 선정</a>
+<a href="../../docs/optimization/replace-hub.html" class="nav-link">허브 교체하기</a>
+<a href="../../docs/optimization/channel-tuning.html" class="nav-link">채널 튜닝하기</a>
+<a href="../../docs/optimization/download-floor-plan.html" class="nav-link">평면도 다운로드</a>
+</div>
+<div class="nav-group"><p class="nav-title">IoT 용어 사전</p>
+<a href="../../docs/glossary/smartthings.html" class="nav-link">SmartThings</a>
+<a href="../../docs/glossary/smartthings-edge.html" class="nav-link">SmartThings Edge</a>
+<a href="../../docs/glossary/map-view.html" class="nav-link">Map View</a>
+<a href="../../docs/glossary/hub-core.html" class="nav-link">Hub Core</a>
+<a href="../../docs/glossary/zigbee.html" class="nav-link">Zigbee</a>
+<a href="../../docs/glossary/z-wave.html" class="nav-link">Z-Wave</a>
+<a href="../../docs/glossary/wi-fi.html" class="nav-link">Wi-Fi</a>
+<a href="../../docs/glossary/thread.html" class="nav-link">Thread</a>
+<a href="../../docs/glossary/matter.html" class="nav-link">Matter</a>
+<a href="../../docs/glossary/hca-standard.html" class="nav-link">HCA 표준</a>
+<a href="../../docs/glossary/galaxy-find-network.html" class="nav-link">Galaxy Find Network</a>
+<a href="../../docs/glossary/community-terms.html" class="nav-link">커뮤니티 용어</a>
+</div>
+<div class="nav-group"><p class="nav-title">디바이스 &amp; 지원</p>
+<a href="../../docs/devices/smartthings-hub.html" class="nav-link">SmartThings Hub</a>
+<a href="../../docs/devices/smartthings-station.html" class="nav-link">SmartThings Station</a>
+<a href="../../docs/wizard/index.html" class="nav-link">빠른 시작 마법사</a>
+<a href="../../docs/resources/official-sites.html" class="nav-link">공식 사이트 모음</a>
+<a href="../../docs/resources/community-sites.html" class="nav-link">커뮤니티 사이트</a>
+<a href="../../docs/changelog/2025-07-12.html" class="nav-link">패치노트</a>
+</div>
+    </aside>
+
+    <main class="content">
+      <nav class="breadcrumb" aria-label="현재 위치">
+        <a href="../../index.html">홈</a>
+        <span>/</span>
+        <span>SmartThings를 쓰는 법</span>
+        <span>/</span>
+        <strong>SmartThings를 설치하는 법</strong>
+      </nav>
+
+      <article class="doc-section article-card">
+        <div class="article-header">
+          <span class="badge badge-soft">SmartThings를 쓰는 법</span>
+          <h1>SmartThings를 설치하는 법</h1>
+        </div>
+        <div class="article-body">
+          <p color="gray">
+(2025.03.02. 에 업데이트 됨)
+</p>
+
+
+
+<h2><b>어디서 SmartThings를 다운로드할까?</b></h2>
+
+<h3 color="gray">
+스마트홈을 지을 때 가장 먼저 해야 하는 것은 SmartThings를 다운로드하는 것이다.
+</h3>
+
+<h3 color="gray">
+<b>SmartThings는 여러 OS에서 쓸 수 있다. SmartThings를 쓸 수 있는 OS는 </b>Android, Wear OS Powered by Samsung, Tizen, Windows, MBUX, IOS, IPAD OS, Garmin OS, Watch OS로 모두 9가지이다.
+</h3>
+
+<h3 color="gray">
+아래의 가이드를 보면서 나의 디바이스에 SmartThings를 다운로드할 수 있다.
+</h3>
+
+
+
+
+
+
+
+<details><summary><span class="notion-gray">Galaxy 유저는 SmartThings가 이미 깔려있다.</span></summary><div><div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/install/smartthings-install-000-samsung.png" alt="
+
+
+
+
+
+
+Galaxy에는 처음부터 SmartThings가 깔려 있다. 
+
+
+
+앱스의 Samsung 폴더 안에 SmartThings를 누르면 " loading="lazy" /><figcaption></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/install/smartthings-install-003-samsung.png" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<h3 color="gray">
+Galaxy에는 처음부터 SmartThings가 깔려 있다. 
+</h3>
+
+<h3 color="gray">
+앱스의 Samsung 폴더 안에 SmartThings를 누르면 바로 SmartThings의 웰컴 세팅을 시작할 수 있다.
+</h3></div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 Android에서 깔기</span></summary><div><div class="callout-box"><a href="https://galaxystore.samsung.com/prepost/000004262296" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Galaxy Store</span></a></div>
+
+<div class="callout-box"><a href="https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Playstore</span></a></div>
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/install/smartthings-install-002-samsung.png" alt="가이드 이미지" loading="lazy" /></figure>
+Galaxy Store에서 SmartThings를 깔 수 있다.</figcaption></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/install/smartthings-install-003-samsung-2.png" alt="Playstore에서 SmartThings를 깔 수 있다." loading="lazy" /><figcaption>Playstore에서 SmartThings를 깔 수 있다.</figcaption></figure></div></div>
+
+<h3 color="gray">
+Galaxy Store와 Playstore에서 SmartThings를 깔 수 있다.
+</h3>
+
+<h3 color="gray">
+Galaxy Fold와 Galaxy Tab에서도 SmartThings를 깔아서 쓸 수 있다.
+</h3></div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 Wear OS Powered by Samsung에서 깔기</span></summary><div><div class="callout-box"><a href="https://play.google.com/store/apps/details?id=com.samsung.android.oneconnect" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Playstore</span></a></div>
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/install/smartthings-install-004-samsung.png" alt="Galaxy Watch에는 처음부터 SmartThings가 깔려 있다.." loading="lazy" /><figcaption>Galaxy Watch에는 처음부터 SmartThings가 깔려 있다..</figcaption></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/general/easy-to-scale-up-or-down.png" alt="Playstore에서 SmartThings를 깔 수 있다." loading="lazy" /><figcaption>Playstore에서 SmartThings를 깔 수 있다.</figcaption></figure></div></div>
+
+<h3 color="gray">
+Playstore에서 SmartThings를 깔 수 있다.
+</h3>
+
+<h3 color="gray">
+Galaxy Watch에는 처음부터 SmartThings가 깔려 있다. 앱스의 SmartThings를 누르면 바로 SmartThings의 웰컴 세팅을 시작할 수 있다.
+</h3></div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 Tizen에서 깔기</span></summary><div>### 삼성 TV에는 처음부터 SmartThings가 깔려 있다. 앱스의 SmartThings를 누르면 바로 SmartThings의 웰컴 세팅을 시작할 수 있다.
+
+
+
+쓰는중입니다.</div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 Windows에서 깔기</span></summary><div><div class="callout-box"><a href="https://apps.microsoft.com/detail/9N3ZBH5V7HX6?hl=ko-kr&gl=KR&ocid=pdpshare" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Windows Store</span></a></div>
+
+
+
+<figure class="article-figure"><img src="../../assets/images/guides/install/smartthings-install-005-samsung.png" alt="가이드 이미지" loading="lazy" /></figure>
+
+<h3 color="gray">
+Windows Store 에서 SmartThings를 깔 수 있다.
+</h3>
+
+<h3 color="gray">
+Galaxy Book에는 처음부터 SmartThings가 깔려 있다. 앱스의 SmartThings를 누르면 바로 SmartThings의 웰컴 세팅을 시작할 수 있다.
+</h3></div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 IOS에서 깔기</span></summary><div><div class="callout-box"><a href="https://apps.microsoft.com/detail/9N3ZBH5V7HX6?hl=ko-kr&gl=KR&ocid=pdpshare" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Appstore</span></a></div>
+
+
+
+쓰는중입니다.</div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 IPAD OS에서 깔기</span></summary><div><div class="callout-box"><a href="https://apps.microsoft.com/detail/9N3ZBH5V7HX6?hl=ko-kr&gl=KR&ocid=pdpshare" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Appstore</span></a></div>
+
+
+
+쓰는중입니다.</div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 Garmin OS에서 깔기</span></summary><div><div class="callout-box"><a href="https://apps.garmin.com/ko-KR/apps/dbc89b4c-cc82-480d-ae0e-58614272fecc" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Connect IQ Store</span></a></div>
+
+
+
+쓰는중입니다.</div></details>
+
+<details><summary><span class="notion-gray">SmartThings를 Watch OS에서 깔기</span></summary><div><div class="callout-box"><a href="https://apps.microsoft.com/detail/9N3ZBH5V7HX6?hl=ko-kr&gl=KR&ocid=pdpshare" target="_blank" rel="noopener noreferrer"><span class="notion-blue">SmartThings - Appstore</span></a></div>
+
+
+
+쓰는중입니다.</div></details>
+
+
+
+
+
+
+
+<h2>Welcome 세팅을 끝내기</h2>
+
+<h3 color="gray">
+SmartThings를 처음 켜면 Welcome 세팅을 할 수 있다.
+</h3>
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/general/smartthings-setup-000-samsung-g.png" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/general/smartthings-setup-001-samsung-g.png" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+<p color="gray" />
+
+<h3 color="gray">
+SmartThings를 처음 켜고 [계속] 버튼을 눌러서 Welcome 세팅에서 접근 권한의 동의를 시작한다.
+</h3>
+
+
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/general/smartthings-setup-005-samsung-ga.gif" alt="가이드 이미지" loading="lazy" /></figure></div><div class="notion-col"><figure class="article-figure"><img src="../../assets/images/guides/general/smartthings-setup-003-samsung-g.png" alt="가이드 이미지" loading="lazy" /></figure></div></div>
+
+
+
+<h3 color="gray">
+접근 권한의 동의가 끝나면 가이드과 함께 SmartThings가 켜진다. 오른쪽 위의 [로그인] 버튼을 눌러서 삼성계정에 로그인한다. 
+</h3>
+
+<h3 color="gray">
+삼성계정에 로그인 하면 SmartThings의 Welcome 세팅이 끝난다.   
+</h3>
+
+
+
+
+
+
+
+<h2>SmartThings Map View 만들기</h2>
+
+<h3 color="gray">
+SmartThings 설치를 마쳤다면, 이제는 SmartThings에 내 집의 장소와 방을 올려서 Map View를 만들어 볼 차례이다.
+</h3>
+
+<h3 color="gray">
+Map View는 3D 그래픽으로 되어 있는 버추얼 세계의 스마트홈이다. 유저는 Map View로 집을 한눈에 둘러보며 스마트홈을 컨트롤할 수 있다.
+</h3>
+
+<h3 color="gray">
+Map View는 장소와 방으로 이루어져 있다. 장소는 스마트홈이 커버하는 곳을 뜻하며, <b>방</b>은 장소를 여러 곳으로 나누어서 디바이스를 모아둘 수 있는 섹터이다. Map View와 장소와 방을 세팅하면 나의 집이 SmartThings에 보여진다.
+</h3>
+
+<h3 color="gray">
+다음 글인 Map View 만들기 에서 알아볼 수 있다.
+</h3>
+
+
+
+
+
+
+
+<hr />
+
+<h3 color="gray">
+<span class="notion-gray"> </span><span class="notion-gray"></span><span class="notion-gray"> SmartThings를 쓰는 법</span>
+</h3>
+
+<div class="notion-columns" style="grid-template-columns:50.00fr 50.00fr;"><div class="notion-col"><div class="callout-box">첫 글입니다.</div></div><div class="notion-col"><div class="callout-box"><a href="../../docs/how-to/create-map-view.html"><span class="notion-blue">Map View 만들기</span></a></div></div></div>
+        </div>
+      </article>
+
+      <div class="doc-pager"><a class="pager-card" href="../../docs/getting-started/planning-your-smarthome.html"><span class="muted small">← 이전 문서</span><strong>스마트홈 계획 세우기</strong></a><a class="pager-card pager-next" href="../../docs/how-to/create-map-view.html"><span class="muted small">다음 문서 →</span><strong>Map View 만들기</strong></a></div>
+
+      <footer class="site-footer">
+        <p class="muted small">© 2025. 스마트싱스 갤러리. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  
+  <nav class="oui-inapp-nav" aria-label="모바일 내비게이션">
+    <a href="../../index.html" class="oui-tab">홈</a>
+    <a href="../../docs/getting-started/home-vs-smarthome.html" class="oui-tab">입문</a>
+    <a href="../../docs/how-to/install-smartthings.html" class="oui-tab active">사용법</a>
+    <a href="../../docs/wizard/index.html" class="oui-tab">마법사</a>
+  </nav>
+  <button id="scroll-top" class="oui-fab" aria-label="맨 위로">↑</button>
+  <script src="../../js/search-data.js"></script>
+  <script src="../../js/app.js"></script>
+</body>
+</html>
